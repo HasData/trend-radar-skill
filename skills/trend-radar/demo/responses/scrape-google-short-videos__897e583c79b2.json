@@ -1,0 +1,111 @@
+{
+ "shortVideos": [
+  {
+   "position": 1,
+   "title": "What is an MCP server? The Model Context Protocol in under a ...",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/shorts/nFsCnYWRH34",
+   "videoId": "nFsCnYWRH34",
+   "profileName": "Software Engineering Unpacked",
+   "duration": "0:46"
+  },
+  {
+   "position": 2,
+   "title": "What is an MCP Server? | Model Context Protocol Explained",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/shorts/P8oJAVPYXT4",
+   "videoId": "P8oJAVPYXT4",
+   "profileName": "Learnomate Technologies",
+   "duration": "0:55"
+  },
+  {
+   "position": 3,
+   "title": "5 MCP Servers You Need to Try!",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/shorts/7_GNqs8I4qg",
+   "videoId": "7_GNqs8I4qg",
+   "profileName": "Charlotte Shiron",
+   "duration": "1:19"
+  },
+  {
+   "position": 4,
+   "title": "5 MCP Servers Every Claude Code User Needs Right Now",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/watch?v=mMLJjh9DKzc",
+   "videoId": "mMLJjh9DKzc",
+   "profileName": "FlowCadax",
+   "duration": "0:44"
+  },
+  {
+   "position": 5,
+   "title": "Claude code can't read reddit, so i built an MCP that passes bot ...",
+   "source": "Reddit",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1yb2j3z/claude_code_cant_read_reddit_so_i_built_an_mcp/",
+   "profileName": "EntropyMagnets",
+   "duration": "0:50"
+  },
+  {
+   "position": 6,
+   "title": "OpenAI Just Turned MCP Servers Into Folders. Is Bash All Your ...",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/shorts/EsDq09-uWUo",
+   "videoId": "EsDq09-uWUo",
+   "profileName": "Developers Digest",
+   "duration": "0:58"
+  },
+  {
+   "position": 7,
+   "title": "What Is MCP? Model Context Protocol Explained | Agentic AI in ...",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/watch?v=CGMfvAFi9hQ",
+   "videoId": "CGMfvAFi9hQ",
+   "profileName": "SysPotter",
+   "duration": "1:08"
+  },
+  {
+   "position": 8,
+   "title": "3 Free MCP Servers That Give Any AI Agent Superpowers",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/shorts/UFMY-12myzo",
+   "videoId": "UFMY-12myzo",
+   "profileName": "R Vlog (Rvlog)",
+   "duration": "0:49"
+  },
+  {
+   "position": 9,
+   "title": "4 Free MCP Servers for Claude Code",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/shorts/BFdDicjxGok",
+   "videoId": "BFdDicjxGok",
+   "profileName": "Finn Explains",
+   "duration": "0:57"
+  },
+  {
+   "position": 10,
+   "title": "One MCP Keynote Later...",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/shorts/xAXEm5r8zlo",
+   "videoId": "xAXEm5r8zlo",
+   "profileName": "Kyler Cheatham | Tech",
+   "duration": "1:58"
+  },
+  {
+   "position": 11,
+   "title": "Build an AI Trading System with MCP Servers #shorts",
+   "source": "YouTube",
+   "link": "https://www.youtube.com/shorts/GS3pA7xehLI",
+   "videoId": "GS3pA7xehLI",
+   "profileName": "quantlabs",
+   "duration": "0:32"
+  },
+  {
+   "position": 12,
+   "title": "5 Checks Before You Plug In an MCP Server for AI Security",
+   "source": "Facebook",
+   "link": "https://www.facebook.com/PRABHNAIRINFOSECTRAIN/videos/5-checks-before-you-plug-in-an-mcp-server-mcp-cybsecurity-infosecjobs-aisecurity/2208515183344280/",
+   "videoId": "2208515183344280",
+   "profileName": "Prabh Nair",
+   "duration": "1:19"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "hasdata-trend-radar",
+  "description": "Trend Radar by HasData: what is breaking out around your topic, and the story behind it.",
+  "owner": {
+    "name": "HasData",
+    "url": "https://hasdata.com"
+  },
+  "plugins": [
+    {
+      "name": "trend-radar",
+      "source": "./",
+      "description": "Google Trends shows what is spiking; Trend Radar finds why. Breakout searches matched to the news, YouTube and web stories behind them, through HasData APIs.",
+      "version": "0.2.0",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+ "videos": [
+  {
+   "id": "7664592602431261972",
+   "description": "Why We Need MCP When APIs Already Exist 🤔 One app talking to one service is easy. One app talking to 10 is where it falls apart, and you rebuild the same integration for every new app. MCP is the shared layer that fixes that. Save this for the next time someone asks you the difference. Which service would you connect first? #MCP #ModelContextProtocol #API #AIAgents #FunctionCalling #AIEngineering #LLM #MCPServer #Coding #KodeKloud",
+   "createTime": "2026-07-20T12:53:53.000Z",
+   "url": "https://www.tiktok.com/@kodekloud/video/7664592602431261972",
+   "plays": 678300,
+   "likes": 35000,
+   "comments": 208,
+   "shares": 2361,
+   "author": {
+    "username": "kodekloud"
+   }
+  },
+  {
+   "id": "7715294743613213958",
+   "description": "MCP: The Universal Plug for AI, Explained.",
+   "createTime": "2026-12-04T09:00:00.000Z",
+   "url": "https://www.tiktok.com/@app.engineering/video/7715294743613213958",
+   "plays": 1325,
+   "likes": 36,
+   "comments": 3,
+   "shares": 3,
+   "author": {
+    "username": "app.engineering"
+   }
+  },
+  {
+   "id": "7715425830670765334",
+   "description": "I let Claude use Blender alone Claude built this on its own through the Blender MCP server (ahujasid/blender-mcp on GitHub). #claude #claudeai #mcp #ai #blender ",
+   "createTime": "2026-12-04T12:32:49.000Z",
+   "url": "https://www.tiktok.com/@githubnews/video/7715425830670765334",
+   "plays": 104,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "author": {
+    "username": "githubnews"
+   }
+  },
+  {
+   "id": "7697963208975322390",
+   "description": "#ai #aitools #mcp #aimodels #artificelintelligence ",
+   "createTime": "2026-10-18T11:08:56.000Z",
+   "url": "https://www.tiktok.com/@quadri_folo/photo/7697963208975322390",
+   "plays": 8185,
+   "likes": 212,
+   "comments": 1,
+   "shares": 104,
+   "author": {
+    "username": "quadri_folo"
+   }
+  },
+  {
+   "id": "7715558682305613087",
+   "description": "@wesbos built a 3d CAD model using Solidcraft and their Agent MCP Server",
+   "createTime": "2026-12-04T21:08:25.000Z",
+   "url": "https://www.tiktok.com/@syntaxfm/video/7715558682305613087",
+   "plays": 327,
+   "likes": 14,
+   "comments": 1,
+   "shares": 1,
+   "author": {
+    "username": "syntaxfm"
+   }
+  },
+  {
+   "id": "7674017130207038734",
+   "description": "Does my company need an internal MCP server? Here's why we built one for our agency #MCP #AIForBusiness #SmallBusiness #AIAgents",
+   "createTime": "2026-08-14T22:26:12.000Z",
+   "url": "https://www.tiktok.com/@tjrobertson52/video/7674017130207038734",
+   "plays": 48700,
+   "likes": 1409,
+   "comments": 74,
+   "shares": 529,
+   "author": {
+    "username": "tjrobertson52"
+   }
+  },
+  {
+   "id": "7682035811298151702",
+   "description": "#mcp #acp #openai #anthropic ",
+   "createTime": "2026-09-05T13:02:29.000Z",
+   "url": "https://www.tiktok.com/@kaylumai/video/7682035811298151702",
+   "plays": 20300,
+   "likes": 661,
+   "comments": 38,
+   "shares": 82,
+   "author": {
+    "username": "kaylumai"
+   }
+  },
+  {
+   "id": "7715197477569170702",
+   "description": "How to make your product agent-ready for 2027. More and more, people use their favorite apps through Claude or ChatGPT, so here are 5 tips, from an MCP server to testing with agents. All five are on my Substack. It’s free and the link is in my bio. #aiagents #mcp #claude #ai #startup ",
+   "createTime": "2026-12-03T21:46:43.000Z",
+   "url": "https://www.tiktok.com/@zerotopete/video/7715197477569170702",
+   "plays": 808,
+   "likes": 53,
+   "comments": 3,
+   "shares": 6,
+   "author": {
+    "username": "zerotopete"
+   }
+  },
+  {
+   "id": "7715034487536602375",
+   "description": "Our AI agent deleted a $4,800/month customer. It did exactly what we told it 😬 4 traps on a real Spring AI MCP server, and the fix: ASK · LOCK · SUM · CHECK #springai #aiagent #mcp #java #coding #techtok",
+   "createTime": "2026-12-03T11:14:11.000Z",
+   "url": "https://www.tiktok.com/@withtechnova/video/7715034487536602375",
+   "plays": 88,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "author": {
+    "username": "withtechnova"
+   }
+  },
+  {
+   "id": "7715479292536294677",
+   "description": "A trading system powered by MCP servers and AI agents—just chat, and watch the old workflow disappear. #AITrading #MCP #AIAgents #TradingTech #TechTok",
+   "createTime": "2026-12-04T16:00:02.000Z",
+   "url": "https://www.tiktok.com/@bryan.downing4/video/7715479292536294677",
+   "plays": 23,
+   "likes": 0,
+   "comments": 2,
+   "shares": 0,
+   "author": {
+    "username": "bryan.downing4"
+   }
+  },
+  {
+   "id": "7714925132501781799",
+   "description": "Claude, Codex and Cursor are turning into the new app stores, and plugins are the apps. Claude now lets people auto connect plugins when they log in, so if your MCP server trusts Claude as an issuer, users get set up faster and stay connected without authorising again. For AI builders that means a lot more context about your users from day one, which is where the better products come from, and we're already refactoring our own experiments around it. Watch the full video: https://youtu.be/gfej4cIfEos #ai #claude #mcp",
+   "createTime": "2026-12-03T04:10:09.000Z",
+   "url": "https://www.tiktok.com/@therobertta_/video/7714925132501781799",
+   "plays": 1558,
+   "likes": 48,
+   "comments": 0,
+   "shares": 12,
+   "author": {
+    "username": "therobertta_"
+   }
+  },
+  {
+   "id": "7714302116319350038",
+   "description": "Claude Code can build a 3D character like this in Blender from one drawing, with free open-source GitHub projects. This one was built by Fable 5.2 inside Blender from a single 3-view drawing, for $0. It wrote 1,949 lines of Python, and nothing was sculpted by hand. Blender MCP Server lets Claude Code work inside Blender: build objects and materials, render, export and save. GarmentCode writes sewing patterns as Python and a simulator drapes them. QRemeshify gives the model clean quad topology inside Blender. BlenderProc renders it from any camera angle. OpenCV compares the render with the drawing and scores the fit: on this character it went from 0.49 to 0.92. The whole build took about 75 minutes on one gaming laptop. The full list of 12 projects is in the original post by @0xKense1 on X. Follow for more AI news like this. #claudecode #blender #3d #opensource #ai",
+   "createTime": "2026-12-01T11:52:15.000Z",
+   "url": "https://www.tiktok.com/@morenicksaraev/video/7714302116319350038",
+   "plays": 111300,
+   "likes": 7853,
+   "comments": 72,
+   "shares": 1669,
+   "author": {
+    "username": "morenicksaraev"
+   }
+  },
+  {
+   "id": "7713362885740694815",
+   "description": "you need to build an MCP server right now!! #mcp #devops #ai #programming #techtok ",
+   "createTime": "2026-11-28T23:07:40.000Z",
+   "url": "https://www.tiktok.com/@stackops.academy/video/7713362885740694815",
+   "plays": 383,
+   "likes": 10,
+   "comments": 0,
+   "shares": 1,
+   "author": {
+    "username": "stackops.academy"
+   }
+  },
+  {
+   "id": "7646668993247399175",
+   "description": "Connect Microsoft Clarity and Claude via MCP to Get Amazing Website Insights Microsoft Clarity now has an official MCP server that can connect directly to Claude.  This allows you to ask questions about your website in plain English and get instant answers from your Clarity data. You can analyse pages, devices, scroll depth, countries, engagement metrics, session recordings, heatmaps, and user behaviour patterns without manually digging through reports. This is a great example of how MCP is transforming analytics from dashboards into conversations. #Claude #MicrosoftClarity #MCP #Analytics #website",
+   "createTime": "2026-06-02T05:41:11.000Z",
+   "url": "https://www.tiktok.com/@joshuamaraney/video/7646668993247399175",
+   "plays": 8910,
+   "likes": 275,
+   "comments": 16,
+   "shares": 112,
+   "author": {
+    "username": "joshuamaraney"
+   }
+  },
+  {
+   "id": "7711921301685832974",
+   "description": "Chaos’s V-Ray Collection update adds MCP servers, so assistants like Claude and ChatGPT can inspect scenes, adjust supported lighting and material settings, find and place assets, and automate repetitive tasks. V-Ray MCP runs in SketchUp and Rhino. The built-in AI Assistant adds Sky Match and Render Critique. ● MCP servers live for V-Ray, Chaos Cosmos and Anima. Vantage is coming soon. ● Cosmos can build a custom 3D model from a single reference image ● Render Critique gives feedback on your renders ● Everything comes with one V-Ray Collection license ✅ Follow @constructing.tomorrow for more content related to construction Construction, construction management, project management, project manager, ai in aec, civil engineering, BIM, AI in Architecture, Sketchup, Rhino #construction #architecture #civilengineering",
+   "createTime": "2026-12-03T01:25:00.000Z",
+   "url": "https://www.tiktok.com/@constructing.tomorrow/video/7711921301685832974",
+   "plays": 247,
+   "likes": 10,
+   "comments": 0,
+   "shares": 0,
+   "author": {
+    "username": "constructing.tomorrow"
+   }
+  },
+  {
+   "id": "7636820931545009415",
+   "description": "Connect Claude and ChatGPT to Meta Ads with The Official Meta MCP  Meta has officially launched its MCP server, allowing AI assistants like Claude and ChatGPT to connect directly to Meta ad accounts. This means campaigns can now be managed using plain conversational language instead of manually working through Ads Manager. Watch the video to learn more  #meta #metaAds #claude #ChatGPT #MCP ",
+   "createTime": "2026-05-06T16:45:40.000Z",
+   "url": "https://www.tiktok.com/@joshuamaraney/video/7636820931545009415",
+   "plays": 8914,
+   "likes": 210,
+   "comments": 6,
+   "shares": 91,
+   "author": {
+    "username": "joshuamaraney"
+   }
+  },
+  {
+   "id": "7713868963880504628",
+   "description": "MCP just turned two — with 700M downloads a month 🤯 ✅ MCP SDK downloads: 700M+ a month, up from 400M in July ✅ 10,000+ connectors for Claude ✅ Skills over MCP (beta): servers ship playbooks, not just tools ✅ Tasks + Elicitation now GA — background jobs, mid-task questions ✅ File Uploads coming soon; tool search cuts context 85%+ The connector is becoming a teammate. Try one skill on your busiest workflow. Comment TOOLS and I'll send you the link 👇 #aitools #aitok #mcp #anthropic #claude #aiagents #technews",
+   "createTime": "2026-11-30T07:51:23.000Z",
+   "url": "https://www.tiktok.com/@yes54188/video/7713868963880504628",
+   "plays": 6,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "author": {
+    "username": "yes54188"
+   }
+  },
+  {
+   "id": "7715037643423157518",
+   "description": "Google Workspace will require outside AI agents to use its MCP servers or CLI starting Feb. 1, 2027. Now ask: is your ERP ready for agents? 👀 When did your team last check your integration layer? 👇 #erp #aiagents #mcp #digitaltransformation #techtok #corporatelife #cio #enterprisetech #businesstips #fyp",
+   "createTime": "2026-12-03T11:26:37.000Z",
+   "url": "https://www.tiktok.com/@erickimberling0/video/7715037643423157518",
+   "plays": 256,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "author": {
+    "username": "erickimberling0"
+   }
+  },
+  {
+   "id": "7701288175452310816",
+   "description": "Envoie moi « MCP » en DM (en DM) et je t’envoie le guide pour les connecter #automatisation #claude #business #businessenligne #skills ",
+   "createTime": "2026-10-27T10:11:28.000Z",
+   "url": "https://www.tiktok.com/@pabloetlucas/video/7701288175452310816",
+   "plays": 13400,
+   "likes": 686,
+   "comments": 62,
+   "shares": 113,
+   "author": {
+    "username": "pabloetlucas"
+   }
+  },
+  {
+   "id": "7715170147958344973",
+   "description": "3 months: one engineer built an entire MCP Server with Claude Code. Build a one-person AI business by connecting Claude Code, MCP servers, and AI agents to automate one costly workflow. Sell the outcome, then improve the system each month. Save this for when you pick your first workflow to automate. #claudecode #mcpserver #aiworkflowautomation #onepersonaibusiness",
+   "createTime": "2026-12-03T20:00:36.000Z",
+   "url": "https://www.tiktok.com/@kevinthesystembuilder/video/7715170147958344973",
+   "plays": 162,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "author": {
+    "username": "kevinthesystembuilder"
+   }
+  },
+  {
+   "id": "7714682592179686677",
+   "description": "Your daily signal: Google's agent browser hit 59,529 stars. 🔍 Open Source Spotlight #1 — Chrome DevTools MCP: Google's open-source MCP server that lets AI coding agents control a real Chrome browser. We recorded it live in our own test session (v1.14.0): the agent loaded example.com, opened web.dev, and scrolled it alone. 📌 The repo (checked Nov 27, 2026): 59,529 stars · v1.14.0 (Nov 24, 2026) · License: Apache-2.0 · Maintainer: Google's Chrome DevTools team · 63 tools in 13 categories, per the project's own tool reference. ⚠️ The honest limits: the project itself warns the agent can inspect, debug, and modify any data in that browser; Google usage statistics are on by default (opt-out available); only Google Chrome is officially supported; needs Node.js LTS + current stable Chrome. Trace numbers in the video (LCP 211 ms, CLS 0.00) are a lab result from our recorded test session — not a general benchmark. Would you run this on your own machine — or is a paid browser-testing tool still worth paying for? Tell us in the comments. 🤖 AI-narrated • Facts checked #OpenSource #DevTools #AI #CodingAgents #Chrome",
+   "createTime": "2026-12-02T12:28:38.000Z",
+   "url": "https://www.tiktok.com/@ndf.std/video/7714682592179686677",
+   "plays": 116,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "author": {
+    "username": "ndf.std"
+   }
+  }
+ ]
+}

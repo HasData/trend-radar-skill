@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-12-05T01:37:50+00:00",
+  "config": {
+    "topics": [
+      "vibe coding",
+      "mcp servers",
+      "ai code review"
+    ],
+    "country": "us",
+    "language": "en",
+    "window": "week",
+    "sources": [
+      "news",
+      "shorts",
+      "youtube"
+    ]
+  },
+  "note": "Real HasData API responses, trimmed to the fields the engine reads."
+}

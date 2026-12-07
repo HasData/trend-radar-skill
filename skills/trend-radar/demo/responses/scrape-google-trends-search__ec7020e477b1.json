@@ -1,0 +1,795 @@
+{
+ "interestOverTime": {
+  "timelineData": [
+   {
+    "date": "Nov 5, 2026",
+    "timestamp": "1793836800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "45",
+      "extractedValue": 45,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "13",
+      "extractedValue": 13,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "17",
+      "extractedValue": 17,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 6, 2026",
+    "timestamp": "1793923200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "66",
+      "extractedValue": 66,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     },
+     {
+      "query": "ai code review",
+      "value": "17",
+      "extractedValue": 17,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 7, 2026",
+    "timestamp": "1794009600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "48",
+      "extractedValue": 48,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "10",
+      "extractedValue": 10,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "17",
+      "extractedValue": 17,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 8, 2026",
+    "timestamp": "1794096000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "45",
+      "extractedValue": 45,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "12",
+      "extractedValue": 12,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "11",
+      "extractedValue": 11,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 9, 2026",
+    "timestamp": "1794182400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "44",
+      "extractedValue": 44,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     },
+     {
+      "query": "ai code review",
+      "value": "14",
+      "extractedValue": 14,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 10, 2026",
+    "timestamp": "1794268800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "42",
+      "extractedValue": 42,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "15",
+      "extractedValue": 15,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     }
+    ]
+   },
+   {
+    "date": "Nov 11, 2026",
+    "timestamp": "1794355200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "54",
+      "extractedValue": 54,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "17",
+      "extractedValue": 17,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "9",
+      "extractedValue": 9,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 12, 2026",
+    "timestamp": "1794441600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "58",
+      "extractedValue": 58,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "12",
+      "extractedValue": 12,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "9",
+      "extractedValue": 9,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 13, 2026",
+    "timestamp": "1794528000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "63",
+      "extractedValue": 63,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "17",
+      "extractedValue": 17,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "10",
+      "extractedValue": 10,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 14, 2026",
+    "timestamp": "1794614400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "35",
+      "extractedValue": 35,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     },
+     {
+      "query": "ai code review",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     }
+    ]
+   },
+   {
+    "date": "Nov 15, 2026",
+    "timestamp": "1794700800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "33",
+      "extractedValue": 33,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     },
+     {
+      "query": "ai code review",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     }
+    ]
+   },
+   {
+    "date": "Nov 16, 2026",
+    "timestamp": "1794787200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "41",
+      "extractedValue": 41,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     },
+     {
+      "query": "ai code review",
+      "value": "8",
+      "extractedValue": 8,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 17, 2026",
+    "timestamp": "1794873600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "56",
+      "extractedValue": 56,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "11",
+      "extractedValue": 11,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "12",
+      "extractedValue": 12,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 18, 2026",
+    "timestamp": "1794960000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "50",
+      "extractedValue": 50,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "14",
+      "extractedValue": 14,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "14",
+      "extractedValue": 14,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 19, 2026",
+    "timestamp": "1795046400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "45",
+      "extractedValue": 45,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "12",
+      "extractedValue": 12,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "16",
+      "extractedValue": 16,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 20, 2026",
+    "timestamp": "1795132800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "54",
+      "extractedValue": 54,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "19",
+      "extractedValue": 19,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     }
+    ]
+   },
+   {
+    "date": "Nov 21, 2026",
+    "timestamp": "1795219200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "37",
+      "extractedValue": 37,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "6",
+      "extractedValue": 6,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "8",
+      "extractedValue": 8,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 22, 2026",
+    "timestamp": "1795305600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "100",
+      "extractedValue": 100,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "6",
+      "extractedValue": 6,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "7",
+      "extractedValue": 7,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 23, 2026",
+    "timestamp": "1795392000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "86",
+      "extractedValue": 86,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "9",
+      "extractedValue": 9,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "8",
+      "extractedValue": 8,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 24, 2026",
+    "timestamp": "1795478400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "52",
+      "extractedValue": 52,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "10",
+      "extractedValue": 10,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "8",
+      "extractedValue": 8,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 25, 2026",
+    "timestamp": "1795564800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "52",
+      "extractedValue": 52,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "9",
+      "extractedValue": 9,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "8",
+      "extractedValue": 8,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 26, 2026",
+    "timestamp": "1795651200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "94",
+      "extractedValue": 94,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "6",
+      "extractedValue": 6,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "5",
+      "extractedValue": 5,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 27, 2026",
+    "timestamp": "1795737600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "66",
+      "extractedValue": 66,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "6",
+      "extractedValue": 6,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "6",
+      "extractedValue": 6,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 28, 2026",
+    "timestamp": "1795824000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "41",
+      "extractedValue": 41,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "5",
+      "extractedValue": 5,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "5",
+      "extractedValue": 5,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 29, 2026",
+    "timestamp": "1795910400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "43",
+      "extractedValue": 43,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "6",
+      "extractedValue": 6,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "6",
+      "extractedValue": 6,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 30, 2026",
+    "timestamp": "1795996800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "46",
+      "extractedValue": 46,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "9",
+      "extractedValue": 9,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "8",
+      "extractedValue": 8,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 1, 2026",
+    "timestamp": "1796083200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "54",
+      "extractedValue": 54,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "9",
+      "extractedValue": 9,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "7",
+      "extractedValue": 7,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 2, 2026",
+    "timestamp": "1796169600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "61",
+      "extractedValue": 61,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "11",
+      "extractedValue": 11,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "8",
+      "extractedValue": 8,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 3, 2026",
+    "timestamp": "1796256000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "48",
+      "extractedValue": 48,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "11",
+      "extractedValue": 11,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "9",
+      "extractedValue": 9,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 4, 2026",
+    "timestamp": "1796342400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "41",
+      "extractedValue": 41,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "8",
+      "extractedValue": 8,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "7",
+      "extractedValue": 7,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 5, 2026",
+    "timestamp": "1796428800",
+    "isPartial": true,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "34",
+      "extractedValue": 34,
+      "hasData": true
+     },
+     {
+      "query": "mcp servers",
+      "value": "6",
+      "extractedValue": 6,
+      "hasData": true
+     },
+     {
+      "query": "ai code review",
+      "value": "0",
+      "extractedValue": 0,
+      "hasData": false
+     }
+    ]
+   }
+  ],
+  "averages": [
+   {
+    "query": "vibe coding",
+    "value": 53
+   },
+   {
+    "query": "mcp servers",
+    "value": 9
+   },
+   {
+    "query": "ai code review",
+    "value": 8
+   }
+  ]
+ }
+}

@@ -1,0 +1,427 @@
+{
+ "newsResults": [
+  {
+   "position": 1,
+   "title": "How we built an MCP bridge to give our AgentCore-hosted AI agent access to local MCP tools | Artificial Intelligence",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-we-built-an-mcp-bridge-to-give-our-agentcore-hosted-ai-agent-access-to-local-mcp-tools/",
+   "date": "2026-08-05T07:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services (AWS)"
+   }
+  },
+  {
+   "position": 2,
+   "title": "Top 5 MCP Servers for High-Performance Agentic Development",
+   "link": "https://www.kdnuggets.com/top-5-mcp-servers-for-high-performance-agentic-development",
+   "date": "2026-07-20T07:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 3,
+   "title": "Claude's real superpower isn't code — it's what happens when you add these MCP servers",
+   "link": "https://www.makeuseof.com/claudes-superpower-isnt-code-add-these-mcp-servers/",
+   "date": "2026-05-17T07:00:00.000Z",
+   "source": {
+    "name": "MakeUseOf"
+   }
+  },
+  {
+   "position": 4,
+   "title": "It’s 2 AM. Do You Know Which AIs Your MCP Server Is Talking To?",
+   "link": "https://www.bitsight.com/blog/exposed-mcp-servers-reveal-new-ai-vulnerabilities",
+   "date": "2025-12-11T08:00:00.000Z",
+   "source": {
+    "name": "Bitsight"
+   }
+  },
+  {
+   "position": 5,
+   "title": "AgentBaiting Campaign Uses 800 Fake AI Skills and MCP Servers to Deliver SmartLoader Malware",
+   "link": "https://cybersecuritynews.com/agentbaiting-campaign-fake-ai-skills/",
+   "date": "2026-07-21T07:00:00.000Z",
+   "source": {
+    "name": "CyberSecurityNews"
+   }
+  },
+  {
+   "position": 6,
+   "title": "Letting Claude take control of Home Assistant sounded amazing—but it was far from perfect",
+   "link": "https://www.howtogeek.com/letting-claude-take-control-of-home-assistant/",
+   "date": "2026-06-06T07:00:00.000Z",
+   "source": {
+    "name": "How-To Geek"
+   }
+  },
+  {
+   "position": 7,
+   "title": "15 Best Practices for Building MCP Servers in Production",
+   "link": "https://thenewstack.io/15-best-practices-for-building-mcp-servers-in-production/",
+   "date": "2025-09-15T07:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 8,
+   "title": "I Built a Custom MCP Server in Golang To Make Claude Smarter—Here's How",
+   "link": "https://hackernoon.com/i-built-a-custom-mcp-server-in-golang-to-make-claude-smarterheres-how",
+   "date": "2025-08-04T07:00:00.000Z",
+   "source": {
+    "name": "HackerNoon"
+   }
+  },
+  {
+   "position": 9,
+   "title": "A Security Engineer's Guide to MCP",
+   "link": "https://semgrep.dev/blog/2025/a-security-engineers-guide-to-mcp/",
+   "date": "2025-09-29T07:00:00.000Z",
+   "source": {
+    "name": "Semgrep"
+   }
+  },
+  {
+   "position": 10,
+   "title": "Introducing Atlassian’s Remote Model Context Protocol (MCP) Server",
+   "link": "https://www.atlassian.com/blog/confluence/remote-mcp-server",
+   "date": "2025-05-01T07:00:00.000Z",
+   "source": {
+    "name": "Atlassian"
+   }
+  },
+  {
+   "position": 11,
+   "title": "FastMCP: The Pythonic Way to Build MCP Servers and Clients",
+   "link": "https://www.kdnuggets.com/fastmcp-the-pythonic-way-to-build-mcp-servers-and-clients",
+   "date": "2026-02-19T08:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 12,
+   "title": "Meet the GitHub MCP Registry: The fastest way to discover MCP Servers",
+   "link": "https://github.blog/ai-and-ml/github-copilot/meet-the-github-mcp-registry-the-fastest-way-to-discover-mcp-servers/",
+   "date": "2025-09-18T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 13,
+   "title": "Bringing Some Source of Truth to Your NetAI Agentic Playground",
+   "link": "https://blogs.cisco.com/learning/bringing-some-source-of-truth-to-your-netai-agentic-playground",
+   "date": "2025-09-04T07:00:00.000Z",
+   "source": {
+    "name": "Cisco Blogs"
+   }
+  },
+  {
+   "position": 14,
+   "title": "Top 25 Claude Plugins in 2026: The Complete Guide to Extending Claude Code",
+   "link": "https://explainx.ai/blog/top-25-claude-plugins-2026",
+   "date": "2026-05-28T07:00:00.000Z",
+   "source": {
+    "name": "explainx.ai"
+   }
+  },
+  {
+   "position": 15,
+   "title": "MCP Security in 2026: Lessons From Real Exploits and Early Breaches",
+   "link": "https://hackernoon.com/mcp-security-in-2026-lessons-from-real-exploits-and-early-breaches",
+   "date": "2026-03-02T08:00:00.000Z",
+   "source": {
+    "name": "HackerNoon"
+   }
+  },
+  {
+   "position": 16,
+   "title": "10 MCP Servers for Frontend Developers",
+   "link": "https://thenewstack.io/10-mcp-servers-for-frontend-developers/",
+   "date": "2025-09-19T07:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 17,
+   "title": "Building your first MCP server: How to extend AI tools with custom capabilities",
+   "link": "https://github.blog/ai-and-ml/github-copilot/building-your-first-mcp-server-how-to-extend-ai-tools-with-custom-capabilities/",
+   "date": "2025-08-22T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 18,
+   "title": "10 Awesome MCP Servers",
+   "link": "https://www.kdnuggets.com/10-awesome-mcp-servers",
+   "date": "2025-04-18T07:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 19,
+   "title": "A practical guide on how to use the GitHub MCP server",
+   "link": "https://github.blog/ai-and-ml/generative-ai/a-practical-guide-on-how-to-use-the-github-mcp-server/",
+   "date": "2025-07-30T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 20,
+   "title": "32 MCP Servers You Need To Check Out Now",
+   "link": "https://www.kdnuggets.com/32-mcp-servers-you-need-to-check-out-now",
+   "date": "2025-05-28T07:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 21,
+   "title": "10 MCP Servers for Cybersecurity Professionals and Elite Hackers",
+   "link": "https://snyk.io/articles/10-mcp-servers-for-cybersecurity-professionals-and-elite-hackers/",
+   "date": "2025-06-22T17:14:06.000Z",
+   "source": {
+    "name": "Snyk"
+   }
+  },
+  {
+   "position": 22,
+   "title": "5 ways to transform your workflow using GitHub Copilot and MCP",
+   "link": "https://github.blog/ai-and-ml/github-copilot/5-ways-to-transform-your-workflow-using-github-copilot-and-mcp/",
+   "date": "2025-07-02T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 23,
+   "title": "Introducing advanced tool use for Claude",
+   "link": "https://www.anthropic.com/research/advanced-tool-use",
+   "date": "2025-11-24T08:00:00.000Z",
+   "source": {
+    "name": "Anthropic"
+   }
+  },
+  {
+   "position": 24,
+   "title": "Debugging UI with AI: GitHub Copilot agent mode meets MCP servers",
+   "link": "https://github.blog/ai-and-ml/github-copilot/debugging-ui-with-ai-github-copilot-agent-mode-meets-mcp-servers/",
+   "date": "2025-07-22T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 25,
+   "title": "Connect Claude Code to NotebookLM via MCP: 2026 Guide",
+   "link": "https://pasqualepillitteri.it/en/news/1598/connect-claude-code-notebooklm-mcp-zero-tokens-2026",
+   "date": "2026-01-03T08:00:00.000Z",
+   "source": {
+    "name": "Pasquale Pillitteri"
+   }
+  },
+  {
+   "position": 26,
+   "title": "A Gentle Introduction to MCP Servers and Clients",
+   "link": "https://www.kdnuggets.com/a-gentle-introduction-to-mcp-servers-and-clients",
+   "date": "2025-10-02T07:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 27,
+   "title": "Using LLMs as a reverse engineering sidekick",
+   "link": "https://blog.talosintelligence.com/using-llm-as-a-reverse-engineering-sidekick/",
+   "date": "2025-07-31T07:00:00.000Z",
+   "source": {
+    "name": "Cisco Talos Blog"
+   }
+  },
+  {
+   "position": 28,
+   "title": "6 MCP Servers for Using AI to Generate 3D Models",
+   "link": "https://snyk.io/articles/6-mcp-servers-for-using-ai-to-generate-3d-models/",
+   "date": "2025-05-21T18:15:31.000Z",
+   "source": {
+    "name": "Snyk"
+   }
+  },
+  {
+   "position": 29,
+   "title": "Copilot code review: Agent skills and MCP now generally available",
+   "link": "https://blog.github.com/changelog/2026-07-29-copilot-code-review-agent-skills-and-mcp-now-generally-available/",
+   "date": "2026-07-29T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 30,
+   "title": "Extend large language models powered by Amazon SageMaker AI using Model Context Protocol",
+   "link": "https://aws.amazon.com/blogs/machine-learning/extend-large-language-models-powered-by-amazon-sagemaker-ai-using-model-context-protocol/",
+   "date": "2025-05-01T07:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services"
+   }
+  },
+  {
+   "position": 31,
+   "title": "What MCP and Claude Skills Teach Us About Open Source for AI",
+   "link": "https://www.oreilly.com/radar/what-mcp-and-claude-skills-teach-us-about-open-source-for-ai/",
+   "date": "2025-12-03T08:00:00.000Z",
+   "source": {
+    "name": "O'Reilly Media"
+   }
+  },
+  {
+   "position": 32,
+   "title": "Local Tiny Agents: MCP Agents on Ryzen AI with Lemonade Server",
+   "link": "https://www.amd.com/en/developer/resources/technical-articles/2025/local-tiny-agents--mcp-agents-on-ryzen-ai-with-lemonade-server.html",
+   "date": "2025-06-10T07:00:00.000Z",
+   "source": {
+    "name": "AMD"
+   }
+  },
+  {
+   "position": 33,
+   "title": "Model Context Protocol (MCP) Attacks: Threats, Taxonomy, and Defenses for Tool-Using LLMs",
+   "link": "https://medium.com/@adnanmasood/model-context-protocol-mcp-attacks-threats-taxonomy-and-defenses-for-tool-using-llms-de65fbffedd3",
+   "date": "2025-09-11T07:00:00.000Z",
+   "source": {
+    "name": "Medium"
+   }
+  },
+  {
+   "position": 34,
+   "title": "Security Risks of Agentic AI: A Model Context Protocol (MCP) Introduction",
+   "link": "https://www.bitdefender.com/en-gb/blog/businessinsights/security-risks-agentic-ai-model-context-protocol-mcp-introduction",
+   "date": "2025-09-05T07:00:00.000Z",
+   "source": {
+    "name": "Bitdefender"
+   }
+  },
+  {
+   "position": 35,
+   "title": "7 Best AI Agent Observability Tools for Coding Teams in 2026",
+   "link": "https://www.augmentcode.com/tools/best-ai-agent-observability-tools",
+   "date": "2026-04-21T07:00:00.000Z",
+   "source": {
+    "name": "Augment Code"
+   }
+  },
+  {
+   "position": 36,
+   "title": "Agent mode and MCP support for Copilot in JetBrains, Eclipse, and Xcode now in public preview",
+   "link": "https://blog.github.com/changelog/2025-05-19-agent-mode-and-mcp-support-for-copilot-in-jetbrains-eclipse-and-xcode-now-in-public-preview/",
+   "date": "2025-05-19T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 37,
+   "title": "WebMCP offers path for travel sites to become ‘agent-ready’",
+   "link": "https://www.phocuswire.com/webmcp-travel-ai-browser-hospitality",
+   "date": "2026-02-18T08:00:00.000Z",
+   "source": {
+    "name": "PhocusWire"
+   }
+  },
+  {
+   "position": 38,
+   "title": "Accelerate developer productivity with these 9 open source AI and MCP projects",
+   "link": "https://blog.github.com/open-source/accelerate-developer-productivity-with-these-9-open-source-ai-and-mcp-projects/",
+   "date": "2025-10-17T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 39,
+   "title": "Control Your Spotify Playlist with an MCP Server",
+   "link": "https://www.kdnuggets.com/control-spotify-playlist-with-mcp-server",
+   "date": "2025-04-16T07:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 40,
+   "title": "From MCP to multi-agents: The top 10 new open source AI projects on GitHub right now and why they matter",
+   "link": "https://github.blog/open-source/maintainers/from-mcp-to-multi-agents-the-top-10-open-source-ai-projects-on-github-right-now-and-why-they-matter/",
+   "date": "2025-05-01T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 41,
+   "title": "Top 8 Claude Skills for Developers",
+   "link": "https://snyk.io/articles/top-claude-skills-developers/",
+   "date": "2026-02-26T18:43:17.000Z",
+   "source": {
+    "name": "Snyk"
+   }
+  },
+  {
+   "position": 42,
+   "title": "10 GitHub Repositories for Mastering Agents and MCPs",
+   "link": "https://www.kdnuggets.com/10-github-repositories-for-mastering-agents-and-mcps",
+   "date": "2025-07-07T07:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 43,
+   "title": "Meet3D founder returns with AI-powered OpenSim grid",
+   "link": "https://www.hypergridbusiness.com/2026/04/meet3d-founder-returns-with-ai-powered-opensim-grid/",
+   "date": "2026-04-15T07:00:00.000Z",
+   "source": {
+    "name": "Hypergrid Business"
+   }
+  },
+  {
+   "position": 44,
+   "title": "10 Awesome OCR Models for 2025",
+   "link": "https://www.kdnuggets.com/10-awesome-ocr-models-for-2025",
+   "date": "2025-06-06T07:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 45,
+   "title": "10 GitHub Awesome Lists for Data Science",
+   "link": "https://www.kdnuggets.com/10-github-awesome-lists-for-data-science",
+   "date": "2025-07-01T07:00:00.000Z",
+   "source": {
+    "name": "KDnuggets"
+   }
+  },
+  {
+   "position": 46,
+   "title": "The 10 Best ChatGPT Alternatives This Year",
+   "link": "https://themeisle.com/blog/chatgpt-alternative/",
+   "date": "2025-04-03T07:00:00.000Z",
+   "source": {
+    "name": "Themeisle"
+   }
+  },
+  {
+   "position": 47,
+   "title": "awesome-mcp-servers",
+   "link": "https://opentools.ai/resources/awesome-mcp-servers",
+   "date": "2026-08-30T07:00:00.000Z",
+   "source": {
+    "name": "OpenTools"
+   }
+  }
+ ]
+}

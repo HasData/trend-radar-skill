@@ -1,0 +1,871 @@
+{
+ "geoMap": [
+  {
+   "geo": "LK",
+   "location": "Sri Lanka",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "37%",
+     "extractedValue": 37
+    },
+    {
+     "query": "vibe coding",
+     "value": "63%",
+     "extractedValue": 63
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "DK",
+   "location": "Denmark",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "29%",
+     "extractedValue": 29
+    },
+    {
+     "query": "vibe coding",
+     "value": "71%",
+     "extractedValue": 71
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "BE",
+   "location": "Belgium",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "22%",
+     "extractedValue": 22
+    },
+    {
+     "query": "vibe coding",
+     "value": "78%",
+     "extractedValue": 78
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "AU",
+   "location": "Australia",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "17%",
+     "extractedValue": 17
+    },
+    {
+     "query": "vibe coding",
+     "value": "83%",
+     "extractedValue": 83
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "CA",
+   "location": "Canada",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "15%",
+     "extractedValue": 15
+    },
+    {
+     "query": "vibe coding",
+     "value": "85%",
+     "extractedValue": 85
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "ZA",
+   "location": "South Africa",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "22%",
+     "extractedValue": 22
+    },
+    {
+     "query": "vibe coding",
+     "value": "78%",
+     "extractedValue": 78
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "NL",
+   "location": "Netherlands",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "13%",
+     "extractedValue": 13
+    },
+    {
+     "query": "vibe coding",
+     "value": "87%",
+     "extractedValue": 87
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "US",
+   "location": "United States",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "15%",
+     "extractedValue": 15
+    },
+    {
+     "query": "vibe coding",
+     "value": "85%",
+     "extractedValue": 85
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "SH",
+   "location": "St. Helena",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "32%",
+     "extractedValue": 32
+    },
+    {
+     "query": "vibe coding",
+     "value": "68%",
+     "extractedValue": 68
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "GB",
+   "location": "United Kingdom",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "15%",
+     "extractedValue": 15
+    },
+    {
+     "query": "vibe coding",
+     "value": "85%",
+     "extractedValue": 85
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "CN",
+   "location": "China",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "2%",
+     "extractedValue": 2
+    },
+    {
+     "query": "vibe coding",
+     "value": "98%",
+     "extractedValue": 98
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "IN",
+   "location": "India",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "17%",
+     "extractedValue": 17
+    },
+    {
+     "query": "vibe coding",
+     "value": "83%",
+     "extractedValue": 83
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "DE",
+   "location": "Germany",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "7%",
+     "extractedValue": 7
+    },
+    {
+     "query": "vibe coding",
+     "value": "93%",
+     "extractedValue": 93
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "PL",
+   "location": "Poland",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "14%",
+     "extractedValue": 14
+    },
+    {
+     "query": "vibe coding",
+     "value": "86%",
+     "extractedValue": 86
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "SG",
+   "location": "Singapore",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "2%",
+     "extractedValue": 2
+    },
+    {
+     "query": "vibe coding",
+     "value": "98%",
+     "extractedValue": 98
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "IE",
+   "location": "Ireland",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "10%",
+     "extractedValue": 10
+    },
+    {
+     "query": "vibe coding",
+     "value": "90%",
+     "extractedValue": 90
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "BG",
+   "location": "Bulgaria",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "18%",
+     "extractedValue": 18
+    },
+    {
+     "query": "vibe coding",
+     "value": "82%",
+     "extractedValue": 82
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "NZ",
+   "location": "New Zealand",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "7%",
+     "extractedValue": 7
+    },
+    {
+     "query": "vibe coding",
+     "value": "93%",
+     "extractedValue": 93
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "FI",
+   "location": "Finland",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "7%",
+     "extractedValue": 7
+    },
+    {
+     "query": "vibe coding",
+     "value": "93%",
+     "extractedValue": 93
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "FR",
+   "location": "France",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "9%",
+     "extractedValue": 9
+    },
+    {
+     "query": "vibe coding",
+     "value": "91%",
+     "extractedValue": 91
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "PT",
+   "location": "Portugal",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "6%",
+     "extractedValue": 6
+    },
+    {
+     "query": "vibe coding",
+     "value": "94%",
+     "extractedValue": 94
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "SE",
+   "location": "Sweden",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "6%",
+     "extractedValue": 6
+    },
+    {
+     "query": "vibe coding",
+     "value": "94%",
+     "extractedValue": 94
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "NO",
+   "location": "Norway",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "5%",
+     "extractedValue": 5
+    },
+    {
+     "query": "vibe coding",
+     "value": "95%",
+     "extractedValue": 95
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "CH",
+   "location": "Switzerland",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "3%",
+     "extractedValue": 3
+    },
+    {
+     "query": "vibe coding",
+     "value": "97%",
+     "extractedValue": 97
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "IL",
+   "location": "Israel",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "6%",
+     "extractedValue": 6
+    },
+    {
+     "query": "vibe coding",
+     "value": "94%",
+     "extractedValue": 94
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "PK",
+   "location": "Pakistan",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "5%",
+     "extractedValue": 5
+    },
+    {
+     "query": "vibe coding",
+     "value": "95%",
+     "extractedValue": 95
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "HK",
+   "location": "Hong Kong",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "1%",
+     "extractedValue": 1
+    },
+    {
+     "query": "vibe coding",
+     "value": "99%",
+     "extractedValue": 99
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "AE",
+   "location": "United Arab Emirates",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "6%",
+     "extractedValue": 6
+    },
+    {
+     "query": "vibe coding",
+     "value": "94%",
+     "extractedValue": 94
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "CZ",
+   "location": "Czechia",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "3%",
+     "extractedValue": 3
+    },
+    {
+     "query": "vibe coding",
+     "value": "97%",
+     "extractedValue": 97
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "RO",
+   "location": "Romania",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "8%",
+     "extractedValue": 8
+    },
+    {
+     "query": "vibe coding",
+     "value": "92%",
+     "extractedValue": 92
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "AT",
+   "location": "Austria",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "4%",
+     "extractedValue": 4
+    },
+    {
+     "query": "vibe coding",
+     "value": "96%",
+     "extractedValue": 96
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "HU",
+   "location": "Hungary",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "5%",
+     "extractedValue": 5
+    },
+    {
+     "query": "vibe coding",
+     "value": "95%",
+     "extractedValue": 95
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "BR",
+   "location": "Brazil",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "8%",
+     "extractedValue": 8
+    },
+    {
+     "query": "vibe coding",
+     "value": "92%",
+     "extractedValue": 92
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "GR",
+   "location": "Greece",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "5%",
+     "extractedValue": 5
+    },
+    {
+     "query": "vibe coding",
+     "value": "95%",
+     "extractedValue": 95
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "EG",
+   "location": "Egypt",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "7%",
+     "extractedValue": 7
+    },
+    {
+     "query": "vibe coding",
+     "value": "93%",
+     "extractedValue": 93
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "JP",
+   "location": "Japan",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "18%",
+     "extractedValue": 18
+    },
+    {
+     "query": "vibe coding",
+     "value": "82%",
+     "extractedValue": 82
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "BD",
+   "location": "Bangladesh",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "4%",
+     "extractedValue": 4
+    },
+    {
+     "query": "vibe coding",
+     "value": "96%",
+     "extractedValue": 96
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "MY",
+   "location": "Malaysia",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "2%",
+     "extractedValue": 2
+    },
+    {
+     "query": "vibe coding",
+     "value": "98%",
+     "extractedValue": 98
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "KR",
+   "location": "South Korea",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "7%",
+     "extractedValue": 7
+    },
+    {
+     "query": "vibe coding",
+     "value": "93%",
+     "extractedValue": 93
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "UA",
+   "location": "Ukraine",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "8%",
+     "extractedValue": 8
+    },
+    {
+     "query": "vibe coding",
+     "value": "92%",
+     "extractedValue": 92
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "ES",
+   "location": "Spain",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "5%",
+     "extractedValue": 5
+    },
+    {
+     "query": "vibe coding",
+     "value": "95%",
+     "extractedValue": 95
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "RU",
+   "location": "Russia",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "10%",
+     "extractedValue": 10
+    },
+    {
+     "query": "vibe coding",
+     "value": "90%",
+     "extractedValue": 90
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "PH",
+   "location": "Philippines",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "2%",
+     "extractedValue": 2
+    },
+    {
+     "query": "vibe coding",
+     "value": "98%",
+     "extractedValue": 98
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "CO",
+   "location": "Colombia",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "5%",
+     "extractedValue": 5
+    },
+    {
+     "query": "vibe coding",
+     "value": "95%",
+     "extractedValue": 95
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "VN",
+   "location": "Vietnam",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "1%",
+     "extractedValue": 1
+    },
+    {
+     "query": "vibe coding",
+     "value": "99%",
+     "extractedValue": 99
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "TR",
+   "location": "Türkiye",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "5%",
+     "extractedValue": 5
+    },
+    {
+     "query": "vibe coding",
+     "value": "95%",
+     "extractedValue": 95
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "TW",
+   "location": "Taiwan",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "<1%",
+     "extractedValue": 0
+    },
+    {
+     "query": "vibe coding",
+     "value": "100%",
+     "extractedValue": 100
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "IT",
+   "location": "Italy",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "2%",
+     "extractedValue": 2
+    },
+    {
+     "query": "vibe coding",
+     "value": "98%",
+     "extractedValue": 98
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "MX",
+   "location": "Mexico",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "5%",
+     "extractedValue": 5
+    },
+    {
+     "query": "vibe coding",
+     "value": "95%",
+     "extractedValue": 95
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "AR",
+   "location": "Argentina",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "4%",
+     "extractedValue": 4
+    },
+    {
+     "query": "vibe coding",
+     "value": "96%",
+     "extractedValue": 96
+    }
+   ],
+   "maxValueIndex": 1
+  },
+  {
+   "geo": "ID",
+   "location": "Indonesia",
+   "values": [
+    {
+     "query": "mcp servers",
+     "value": "1%",
+     "extractedValue": 1
+    },
+    {
+     "query": "vibe coding",
+     "value": "99%",
+     "extractedValue": 99
+    }
+   ],
+   "maxValueIndex": 1
+  }
+ ]
+}

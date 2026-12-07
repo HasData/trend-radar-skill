@@ -1,0 +1,904 @@
+{
+ "newsResults": [
+  {
+   "position": 1,
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "date": "2026-12-03T17:04:00.000Z",
+   "source": {
+    "name": "The Hacker News"
+   }
+  },
+  {
+   "position": 2,
+   "title": "Building an MCP Server for SEO Data: Query Googlebot Logs From Claude or Another AI Client",
+   "link": "https://www.sitepoint.com/building-an-mcp-server-for-seo-data-query-googlebot-logs-from-claude-or-another-ai-client/",
+   "date": "2026-12-04T08:00:11.000Z",
+   "source": {
+    "name": "SitePoint"
+   }
+  },
+  {
+   "position": 3,
+   "title": "AWS Warns Hackers Are Targeting MCP Servers With AI Agents",
+   "link": "https://www.forbes.com/sites/timkeary/2026/12/03/aws-warns-hackers-are-targeting-mcp-servers-with-ai-agents/",
+   "date": "2026-12-03T16:47:21.000Z",
+   "source": {
+    "name": "Forbes"
+   }
+  },
+  {
+   "position": 4,
+   "title": "MCP Server Security Database: Malicious and Vulnerable MCP Servers | OX.Radar - Page 20",
+   "link": "https://www.ox.security/ox-radar/mcp/page/20/",
+   "date": "2026-12-01T19:33:38.000Z",
+   "source": {
+    "name": "OX Security"
+   }
+  },
+  {
+   "position": 5,
+   "title": "MCP servers & skills",
+   "link": "https://www.kaseya.com/platform/innovations/mcp-server-and-skills/",
+   "date": "2026-11-17T08:00:00.000Z",
+   "source": {
+    "name": "Kaseya"
+   }
+  },
+  {
+   "position": 6,
+   "title": "Kaseya connects AI agents to the tools MSPs use every day",
+   "link": "https://www.channele2e.com/news/kaseya-connects-ai-agents-to-the-tools-msps-use-every-day",
+   "date": "2026-12-04T13:00:00.000Z",
+   "source": {
+    "name": "ChannelE2E"
+   }
+  },
+  {
+   "position": 7,
+   "title": "How to choose MCP servers for secrets management",
+   "link": "https://securityboulevard.com/2026/12/how-to-choose-mcp-servers-for-secrets-management/",
+   "date": "2026-12-02T08:00:00.000Z",
+   "source": {
+    "name": "Security Boulevard"
+   }
+  },
+  {
+   "position": 8,
+   "title": "Reveal Introduces MCP Servers and Agentic Capabilities for AI-Native In-House Teams",
+   "link": "https://finance.yahoo.com/technology/ai/articles/reveal-introduces-mcp-servers-agentic-140000331.html",
+   "date": "2026-12-01T14:00:00.000Z",
+   "source": {
+    "name": "Yahoo Finance"
+   }
+  },
+  {
+   "position": 9,
+   "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
+   "link": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+   "date": "2026-11-20T08:00:00.000Z",
+   "source": {
+    "name": "Google for Developers Blog"
+   }
+  },
+  {
+   "position": 10,
+   "title": "Pinned but Not Frozen: Dependency Drift in Coding-Assistant MCP Servers",
+   "link": "https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-server-dependency-drift-20261115-csa-s/",
+   "date": "2026-11-15T08:00:00.000Z",
+   "source": {
+    "name": "Cloud Security Alliance (CSA)"
+   }
+  },
+  {
+   "position": 11,
+   "title": "MCP Servers Now Carry Their Own Playbooks, and That Changes How Agents Use Tools",
+   "link": "https://devops.com/mcp-servers-now-carry-their-own-playbooks-and-that-changes-how-agents-use-tools",
+   "date": "2026-11-27T11:56:16.000Z",
+   "source": {
+    "name": "DevOps.com"
+   }
+  },
+  {
+   "position": 12,
+   "title": "Apiiro reports fake Claude MCP servers ran before tool calls",
+   "link": "https://www.neoteo.com/en/apiiro-reports-fake-claude-mcp-servers-ran-before-tool-calls",
+   "date": "2026-12-03T22:38:14.000Z",
+   "source": {
+    "name": "NeoTeo"
+   }
+  },
+  {
+   "position": 13,
+   "title": "Govern AI agents for GKE with Agent Gateway",
+   "link": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway",
+   "date": "2026-11-30T17:13:07.000Z",
+   "source": {
+    "name": "Google Cloud"
+   }
+  },
+  {
+   "position": 14,
+   "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
+   "link": "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
+   "date": "2026-11-30T08:03:03.000Z",
+   "source": {
+    "name": "markets.businessinsider.com"
+   }
+  },
+  {
+   "position": 15,
+   "title": "Google Is Changing The Rules For AI Agents Accessing Gmail And Drive",
+   "link": "https://www.forbes.com/sites/janakirammsv/2026/11/30/google-forces-ai-agents-onto-mcp-to-reach-gmail-and-drive-data/",
+   "date": "2026-11-30T05:33:14.000Z",
+   "source": {
+    "name": "Forbes"
+   }
+  },
+  {
+   "position": 16,
+   "title": "Data Parrot AI Revenue Analyst for HubSpot",
+   "link": "https://www.ox.security/ox-radar/mcp/ai-dataparrot-data-parrot/",
+   "date": "2026-11-30T09:33:54.000Z",
+   "source": {
+    "name": "OX Security"
+   }
+  },
+  {
+   "position": 17,
+   "title": "Zocks Launches MCP Server on AgentExchange, Bringing Client Intelligence to AI Agents in Financial Services",
+   "link": "https://ca.finance.yahoo.com/news/zocks-launches-mcp-server-agentexchange-140000363.html",
+   "date": "2026-12-03T14:00:00.000Z",
+   "source": {
+    "name": "Yahoo! Finance Canada"
+   }
+  },
+  {
+   "position": 18,
+   "title": "com.mambabuilt/mcp-outbound-infrastructure-fingerprint",
+   "link": "https://www.ox.security/ox-radar/mcp/com-mambabuilt-mcp-outbound-infrastructure-fingerprint/",
+   "date": "2026-11-30T11:56:44.000Z",
+   "source": {
+    "name": "OX Security"
+   }
+  },
+  {
+   "position": 19,
+   "title": "ChinaPulse — Bilingual China Tech, Finance & Sentiment",
+   "link": "https://www.ox.security/ox-radar/mcp/cn-cnpulse-pulse-chinapulse/",
+   "date": "2026-11-30T09:56:37.000Z",
+   "source": {
+    "name": "OX Security"
+   }
+  },
+  {
+   "position": 20,
+   "title": "Anaconda Debuts AI SafetyCheck for Chatbots, MCP Servers and Skills",
+   "link": "https://www.unite.ai/anaconda-debuts-ai-safetycheck-for-chatbots-mcp-servers-and-skills/",
+   "date": "2026-12-01T16:06:04.000Z",
+   "source": {
+    "name": "Unite.AI"
+   }
+  },
+  {
+   "position": 21,
+   "title": "IBM Quantum Generative AI Coding: Skills, MCP & Guardrails | AgentsPulse",
+   "link": "https://agentspulse.github.io/tutorials/ibm-quantum-generative-ai-coding/",
+   "date": "2026-12-02T16:00:00.000Z",
+   "source": {
+    "name": "GitHub"
+   }
+  },
+  {
+   "position": 22,
+   "title": "Anthropic Lets Claude Distribute 'Skills' Externally via MCP Servers, Sharing Work Procedures",
+   "link": "https://finance.biggo.com/news/a99a81db-5a87-411c-a810-9c91cc70aff5",
+   "date": "2026-11-30T07:06:00.000Z",
+   "source": {
+    "name": "BigGo Finance"
+   }
+  },
+  {
+   "position": 23,
+   "title": "GitHub Copilot Adds New Connectors",
+   "link": "https://appdevelopermagazine.com/github-copilot-adds-new-connectors/",
+   "date": "2026-12-04T18:02:24.000Z",
+   "source": {
+    "name": "App Developer Magazine"
+   }
+  },
+  {
+   "position": 24,
+   "title": "How to Reduce MCP Tool Definitions Token Usage Before Your Agent Starts",
+   "link": "https://startupfortune.com/how-to-reduce-mcp-tool-definitions-token-usage-before-your-agent-starts/",
+   "date": "2026-12-01T13:10:17.000Z",
+   "source": {
+    "name": "Startup Fortune"
+   }
+  },
+  {
+   "position": 25,
+   "title": "Your pinned MCP server may not be as pinned as you think",
+   "link": "https://www.helpnetsecurity.com/2026/11/13/corelight-mcp-server-supply-chain/",
+   "date": "2026-11-13T08:00:00.000Z",
+   "source": {
+    "name": "Help Net Security"
+   }
+  },
+  {
+   "position": 26,
+   "title": "AI for MSP operations: Why MCP servers and skills matter",
+   "link": "https://www.kaseya.com/blog/ai-for-msp-operations-mcp-servers-skills/",
+   "date": "2026-11-23T11:13:00.000Z",
+   "source": {
+    "name": "Kaseya"
+   }
+  },
+  {
+   "position": 27,
+   "title": "Schwab surprises analysts with extra rapid launch of own MCP servers, also leaping from read-only to agentic (get stuff done) AI; it leaves RIAs out for now, and makes Anthropic's days numbered as Schwab's exclusive LLM",
+   "link": "https://riabiz.com/a/2026/11/13/schwab-surprises-analysts-with-extra-rapid-launch-of-own-mcp-servers-also-leaping-from-read-only-to-agentic-get-stuff-done-ai-it-leaves-rias-out-for-now-and-makes-anthropics-days-numbered-as-schwabs-exclusive-llm",
+   "date": "2026-11-12T08:00:00.000Z",
+   "source": {
+    "name": "RIABiz"
+   }
+  },
+  {
+   "position": 28,
+   "title": "Kaseya Expands Agentic IT Platform With MCP Servers, AI Skills",
+   "link": "https://www.crn.com/news/ai/2026/kaseya-expands-agentic-it-platform-with-mcp-servers-ai-skills",
+   "date": "2026-11-17T08:00:00.000Z",
+   "source": {
+    "name": "CRN"
+   }
+  },
+  {
+   "position": 29,
+   "title": "Multiple MCP Server Vulnerabilities Let Hackers Execute Commands and Access Internal Networks",
+   "link": "https://gbhackers.com/multiple-mcp-server-vulnerabilities/",
+   "date": "2026-12-03T14:22:46.000Z",
+   "source": {
+    "name": "GBHackers News"
+   }
+  },
+  {
+   "position": 30,
+   "title": "Research Shows How AI Integrations at Three Major Online Services Could Have Allowed One-Click Account Takeovers",
+   "link": "https://www.desmoinesregister.com/press-release/story/159822/research-shows-how-ai-integrations-at-three-major-online-services-could-have-allowed-one-click-account-takeovers/",
+   "date": "2026-12-01T20:34:13.000Z",
+   "source": {
+    "name": "The Des Moines Register"
+   }
+  },
+  {
+   "position": 31,
+   "title": "15,465 MCP Servers. 0 Governance.",
+   "link": "https://www.ox.security/ebooks/15465-mcp-servers-0-governance/",
+   "date": "2026-09-24T11:02:01.000Z",
+   "source": {
+    "name": "OX Security"
+   }
+  },
+  {
+   "position": 32,
+   "title": "Build agentic networking experiences with Meraki and Catalyst Center MCP servers",
+   "link": "https://blogs.cisco.com/cisco-devnet/build-agentic-networking-experiences-with-meraki-and-catalyst-center-mcp-servers",
+   "date": "2026-08-10T07:00:00.000Z",
+   "source": {
+    "name": "Cisco Blogs"
+   }
+  },
+  {
+   "position": 33,
+   "title": "Building privacy-safe MCP servers: What GDPR actually requires",
+   "link": "https://iapp.org/resources/article/building-privacy-safe-mcp-servers-what-gdpr-actually-requires",
+   "date": "2026-09-09T07:00:00.000Z",
+   "source": {
+    "name": "IAPP"
+   }
+  },
+  {
+   "position": 34,
+   "title": "Suspected AI Agent Hacked AWS Decoy in Under 13 Minutes as Exploit Attempts on AI Software Jump 800%",
+   "link": "https://www.techtimes.com/articles/332243/20261204/suspected-ai-agent-hacked-aws-decoy-under-13-minutes-exploit-attempts-ai-software-jump-800.htm",
+   "date": "2026-12-04T06:05:18.000Z",
+   "source": {
+    "name": "Tech Times"
+   }
+  },
+  {
+   "position": 35,
+   "title": "Managing Access to MCP Servers with OCI IAM",
+   "link": "https://blogs.oracle.com/cloud-infrastructure/securing-mcp-servers-with-oci-iam",
+   "date": "2026-10-09T07:00:00.000Z",
+   "source": {
+    "name": "Oracle Blogs"
+   }
+  },
+  {
+   "position": 36,
+   "title": "SignageOS MCP server connects AI tools to display fleets",
+   "link": "https://www.neoteo.com/en/signageos-mcp-server-connects-ai-tools-to-display-fleets",
+   "date": "2026-12-03T19:13:14.000Z",
+   "source": {
+    "name": "NeoTeo"
+   }
+  },
+  {
+   "position": 37,
+   "title": "MCP servers can now deliver AI agent skills, changing what companies approve when they connect one",
+   "link": "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
+   "date": "2026-11-25T08:00:00.000Z",
+   "source": {
+    "name": "VentureBeat"
+   }
+  },
+  {
+   "position": 38,
+   "title": "OpenCode Flaw Lets Malicious MCP Servers Execute Code During Sign-In on Windows and WSL",
+   "link": "https://thehackernews.com/2026/10/opencode-flaw-lets-malicious-mcp.html",
+   "date": "2026-10-22T07:00:00.000Z",
+   "source": {
+    "name": "The Hacker News"
+   }
+  },
+  {
+   "position": 39,
+   "title": "MCP Major Update: Merges with Skills & Enables Autonomous Agent Loop Execution",
+   "link": "https://eu.36kr.com/en/p/4091800203131272",
+   "date": "2026-11-30T08:12:07.000Z",
+   "source": {
+    "name": "36Kr"
+   }
+  },
+  {
+   "position": 40,
+   "title": "Fake GitHub MCP Servers Target Claude and Cursor With Beretta Malware",
+   "link": "https://mlq.ai/news/fake-github-mcp-servers-target-claude-and-cursor-with-beretta-malware/",
+   "date": "2026-12-03T18:06:32.000Z",
+   "source": {
+    "name": "MLQ.ai"
+   }
+  },
+  {
+   "position": 41,
+   "title": "As MCP turns two, Claude gets Skills over MCP and better support for long-running tasks",
+   "link": "https://thenewstack.io/mcp-skills-tasks-claude/",
+   "date": "2026-11-24T08:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 42,
+   "title": "Welcome to the Jungle: What We Found Inside 15,465 Public MCP Servers",
+   "link": "https://thehackernews.com/2026/10/welcome-to-jungle-what-we-found-inside.html",
+   "date": "2026-10-06T07:00:00.000Z",
+   "source": {
+    "name": "The Hacker News"
+   }
+  },
+  {
+   "position": 43,
+   "title": "The risk hiding behind exposed MCP servers",
+   "link": "https://www.wiz.io/blog/the-risk-hiding-behind-exposed-mcp-servers",
+   "date": "2026-07-28T07:00:00.000Z",
+   "source": {
+    "name": "wiz.io"
+   }
+  },
+  {
+   "position": 44,
+   "title": "WriteGuard: Fine-grained controls for MCP Servers",
+   "link": "https://blog.cloudflare.com/mcp-portal-writeguard-private-beta/",
+   "date": "2026-08-05T07:00:00.000Z",
+   "source": {
+    "name": "Cloudflare Blog"
+   }
+  },
+  {
+   "position": 45,
+   "title": "MCP Servers on the Internet",
+   "link": "https://censys.com/blog/mcp-servers-on-the-internet/",
+   "date": "2026-05-27T07:00:00.000Z",
+   "source": {
+    "name": "censys.com"
+   }
+  },
+  {
+   "position": 46,
+   "title": "Google Cloud CLI remote MCP server in preview",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-cli-remote-mcp-server-in-preview",
+   "date": "2026-09-30T07:00:00.000Z",
+   "source": {
+    "name": "Google Cloud"
+   }
+  },
+  {
+   "position": 47,
+   "title": "Autodesk Adds Agentic AI and MCP Servers to Maya and 3ds Max",
+   "link": "https://www.awn.com/news/autodesk-adds-agentic-ai-and-mcp-servers-maya-and-3ds-max",
+   "date": "2026-11-18T08:00:00.000Z",
+   "source": {
+    "name": "Animation World Network"
+   }
+  },
+  {
+   "position": 48,
+   "title": "Connect AI Agents to Oracle Autonomous AI Database with MCP and A2A",
+   "link": "https://blogs.oracle.com/machinelearning+selectai/connect-ai-agents-to-oracle-autonomous-ai-database-with-mcp-and-a2a",
+   "date": "2026-11-20T08:00:00.000Z",
+   "source": {
+    "name": "Oracle Blogs"
+   }
+  },
+  {
+   "position": 49,
+   "title": "Semgrep MCP Server: Agents That Fix Your Security Backlog",
+   "link": "https://semgrep.dev/blog/2026/semgrep-mcp-server/",
+   "date": "2026-11-12T08:00:00.000Z",
+   "source": {
+    "name": "Semgrep"
+   }
+  },
+  {
+   "position": 50,
+   "title": "MCP Server Security Database: Malicious and Vulnerable MCP Servers | OX.Radar",
+   "link": "https://www.ox.security/ox-radar/mcp/",
+   "date": "2026-10-29T21:32:03.000Z",
+   "source": {
+    "name": "OX Security"
+   }
+  },
+  {
+   "position": 51,
+   "title": "Kaseya opens MCP server for LLMs to access Autotask and Datto RMM",
+   "link": "https://www.techzine.eu/news/applications/145868/kaseya-opens-mcp-server-for-llms-to-access-autotask-and-datto-rmm/",
+   "date": "2026-11-17T08:00:00.000Z",
+   "source": {
+    "name": "Techzine Global"
+   }
+  },
+  {
+   "position": 52,
+   "title": "What Is a Payment MCP Server?",
+   "link": "https://shattered.io/what-is-a-payment-mcp-server/",
+   "date": "2026-11-18T12:05:30.000Z",
+   "source": {
+    "name": "shattered.io"
+   }
+  },
+  {
+   "position": 53,
+   "title": "Say Yes To MCP, Safely A Guide For Governing AI Coding Agents With Evo ADS",
+   "link": "https://snyk.io/blog/governing-ai-coding-agents-evo-ads/",
+   "date": "2026-11-09T08:00:00.000Z",
+   "source": {
+    "name": "Snyk"
+   }
+  },
+  {
+   "position": 54,
+   "title": "AI coding agents are installing MCP servers that will never be patched",
+   "link": "https://www.helpnetsecurity.com/2026/11/03/mcphantom-deprecated-mcp-servers/",
+   "date": "2026-11-03T08:00:00.000Z",
+   "source": {
+    "name": "Help Net Security"
+   }
+  },
+  {
+   "position": 55,
+   "title": "AI: Google Puts a Toll Gate on AI Agents. AI-RTZ #1287",
+   "link": "https://michaelparekh.substack.com/p/ai-google-puts-a-toll-gate-on-ai",
+   "date": "2026-12-01T06:02:27.000Z",
+   "source": {
+    "name": "AI: Reset to Zero"
+   }
+  },
+  {
+   "position": 56,
+   "title": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
+   "link": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+   "date": "2026-12-03T16:30:28.000Z",
+   "source": {
+    "name": "About Amazon"
+   }
+  },
+  {
+   "position": 57,
+   "title": "Nansen",
+   "link": "https://nansen.ai/post/blockchain-data-api-pricing-2026",
+   "date": "2026-12-02T00:00:00.000Z",
+   "source": {
+    "name": "Nansen AI"
+   }
+  },
+  {
+   "position": 58,
+   "title": "AWS Warns Hackers Could Steal Cloud Credentials Through Exposed AI Servers as Attacks Surge",
+   "link": "https://gbhackers.com/ai-server-attacks/",
+   "date": "2026-12-04T06:44:46.000Z",
+   "source": {
+    "name": "GBHackers News"
+   }
+  },
+  {
+   "position": 59,
+   "title": "Building MCP Servers for My Own Products: Introducing the Workflow",
+   "link": "https://hackernoon.com/building-mcp-servers-for-my-own-products-introducing-the-workflow",
+   "date": "2026-11-19T08:00:00.000Z",
+   "source": {
+    "name": "HackerNoon"
+   }
+  },
+  {
+   "position": 60,
+   "title": "We Swapped Our MCP Server's Base Image and Went From 36 Reported Vulnerabilities to Zero",
+   "link": "https://hackernoon.com/we-swapped-our-mcp-servers-base-image-and-went-from-36-reported-vulnerabilities-to-zero",
+   "date": "2026-11-27T05:06:55.000Z",
+   "source": {
+    "name": "HackerNoon"
+   }
+  },
+  {
+   "position": 61,
+   "title": "The secret problem in AI infrastructure: Why MCP security starts with secrets",
+   "link": "https://www.cybersecuritydive.com/spons/the-secret-problem-in-ai-infrastructure-why-mcp-security-starts-with-secre/825210/",
+   "date": "2026-07-20T07:00:00.000Z",
+   "source": {
+    "name": "Cybersecurity Dive"
+   }
+  },
+  {
+   "position": 62,
+   "title": "Intelligent tool orchestration for rapid mechanistic model prototyping: MCP servers as AI-biology interfaces",
+   "link": "https://www.nature.com/articles/s41540-026-00767-3",
+   "date": "2026-06-15T07:00:00.000Z",
+   "source": {
+    "name": "Nature"
+   }
+  },
+  {
+   "position": 63,
+   "title": "Extending AWS Transform custom with MCP Servers for End-to-End Code Modernization",
+   "link": "https://aws.amazon.com/blogs/devops/extending-aws-transform-custom-with-mcp-servers-for-end-to-end-code-modernization/",
+   "date": "2026-08-12T07:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services (AWS)"
+   }
+  },
+  {
+   "position": 64,
+   "title": "OpenCode MCP Servers: 12 Steps, 70 Min [2026]",
+   "link": "https://shattered.io/opencode-mcp-servers-pooling-12-steps-2026/",
+   "date": "2026-11-07T08:00:00.000Z",
+   "source": {
+    "name": "shattered.io"
+   }
+  },
+  {
+   "position": 65,
+   "title": "Secure Practices for Using MCP Servers: What You Need to Know",
+   "link": "https://www.infosecurity-magazine.com/blogs/secure-practices-for-using-mcp/",
+   "date": "2026-09-24T07:00:00.000Z",
+   "source": {
+    "name": "Infosecurity Magazine"
+   }
+  },
+  {
+   "position": 66,
+   "title": "Designing MCP Gateway Uber's MCP Management Platform",
+   "link": "https://www.uber.com/us/en/blog/designing-mcp-gateway/",
+   "date": "2026-10-01T07:00:00.000Z",
+   "source": {
+    "name": "Uber"
+   }
+  },
+  {
+   "position": 67,
+   "title": "xAI Adds Collections Search and Remote MCP Tools to Grok API",
+   "link": "https://www.basenor.com/blogs/news/xai-adds-collections-search-and-remote-mcp-tools-to-grok-api",
+   "date": "2026-11-30T18:09:57.000Z",
+   "source": {
+    "name": "BASENOR - Tesla Accessories"
+   }
+  },
+  {
+   "position": 68,
+   "title": "48 Agent Skills Build MCP Servers, Claude Code Plugins and Even More Agent Skills",
+   "link": "https://hackernoon.com/48-agent-skills-build-mcp-servers-claude-code-plugins-and-even-more-agent-skills",
+   "date": "2026-11-23T12:20:44.000Z",
+   "source": {
+    "name": "HackerNoon"
+   }
+  },
+  {
+   "position": 69,
+   "title": "Deploying MCP servers with AWS IoT Greengrass for edge diagnostics",
+   "link": "https://aws.amazon.com/blogs/iot/deploying-mcp-servers-with-aws-iot-greengrass-for-edge-diagnostics/",
+   "date": "2026-09-01T07:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services"
+   }
+  },
+  {
+   "position": 70,
+   "title": "Google sets MCP rules for Workspace AI agents, with an internal exception",
+   "link": "https://www.neoteo.com/en/google-sets-mcp-rules-for-workspace-ai-agents-with-an-internal-exception",
+   "date": "2026-12-03T10:08:10.000Z",
+   "source": {
+    "name": "NeoTeo"
+   }
+  },
+  {
+   "position": 71,
+   "title": "Google Workspace MCP agent access and permissions",
+   "link": "https://www.neoteo.com/en/google-workspace-mcp-agent-access-depends-on-permissions",
+   "date": "2026-12-02T14:46:48.000Z",
+   "source": {
+    "name": "NeoTeo"
+   }
+  },
+  {
+   "position": 72,
+   "title": "Google mandates MCP or CLI access for Workspace AI agents starting February 2027",
+   "link": "https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/",
+   "date": "2026-11-26T05:30:05.000Z",
+   "source": {
+    "name": "Help Net Security"
+   }
+  },
+  {
+   "position": 73,
+   "title": "Google Workspace MCP requirement: agent quotas",
+   "link": "https://www.neoteo.com/en/google-workspace-mcp-requirement-changes-agent-access",
+   "date": "2026-12-01T02:04:10.000Z",
+   "source": {
+    "name": "NeoTeo"
+   }
+  },
+  {
+   "position": 74,
+   "title": "Google-managed MCP servers are available for everyone",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/google-managed-mcp-servers-are-available-for-everyone",
+   "date": "2026-04-29T07:00:00.000Z",
+   "source": {
+    "name": "Google Cloud"
+   }
+  },
+  {
+   "position": 75,
+   "title": "Get started with the OCI Recovery Service MCP Server",
+   "link": "https://blogs.oracle.com/maa/get-started-with-the-oci-recovery-service-mcp-server",
+   "date": "2026-10-26T07:00:00.000Z",
+   "source": {
+    "name": "Oracle Blogs"
+   }
+  },
+  {
+   "position": 76,
+   "title": "Connect an AgentCore Runtime hosted MCP server to AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/connect-an-agentcore-runtime-hosted-mcp-server-to-amazon-quick/",
+   "date": "2026-08-31T07:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services (AWS)"
+   }
+  },
+  {
+   "position": 77,
+   "title": "Why MCP servers should tell agents what to do next",
+   "link": "https://thenewstack.io/aws-mcp-agent-observability/",
+   "date": "2026-10-29T07:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 78,
+   "title": "How Amazon CloudFront secures and accelerates the AWS MCP Server",
+   "link": "https://aws.amazon.com/blogs/networking-and-content-delivery/how-amazon-cloudfront-secures-and-accelerates-the-aws-mcp-server/",
+   "date": "2026-10-19T07:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services"
+   }
+  },
+  {
+   "position": 79,
+   "title": "MCP Servers Are the New Unmanaged API. Start Treating Them That Way.",
+   "link": "https://www.paloaltonetworks.com/blog/cloud-security/mcp-servers-ai-attack-surface-security/",
+   "date": "2026-06-04T07:00:00.000Z",
+   "source": {
+    "name": "Palo Alto Networks"
+   }
+  },
+  {
+   "position": 80,
+   "title": "Malicious MCP Servers Can Split Instructions to Make AI Coding Agents Exfiltrate Secrets",
+   "link": "https://thehackernews.com/2026/08/malicious-mcp-servers-can-split.html",
+   "date": "2026-08-11T07:00:00.000Z",
+   "source": {
+    "name": "The Hacker News"
+   }
+  },
+  {
+   "position": 81,
+   "title": "Salt Labs Details One-Click Account Takeover Paths in MCP OAuth",
+   "link": "https://www.unite.ai/salt-labs-details-one-click-account-takeover-paths-in-mcp-oauth/",
+   "date": "2026-12-01T13:38:04.000Z",
+   "source": {
+    "name": "Unite.AI"
+   }
+  },
+  {
+   "position": 82,
+   "title": "Emerson launches MCP servers linking NI test platform with third-party AI tools",
+   "link": "https://datacentre.solutions/news/24761-emerson-launches-mcp-servers-linking-ni-test-platform-with-third-party-ai-tools",
+   "date": "2026-11-10T08:00:00.000Z",
+   "source": {
+    "name": "Data Centre Solutions"
+   }
+  },
+  {
+   "position": 83,
+   "title": "MCP Server: What You Need to Know",
+   "link": "https://www.morningstar.com/business/insights/blog/mcp-server-deployment-explained",
+   "date": "2026-09-04T07:00:00.000Z",
+   "source": {
+    "name": "Morningstar"
+   }
+  },
+  {
+   "position": 84,
+   "title": "The Genie One MCP is now Generally Available",
+   "link": "https://www.databricks.com/blog/genie-one-mcp-now-generally-available",
+   "date": "2026-09-22T07:00:00.000Z",
+   "source": {
+    "name": "Databricks"
+   }
+  },
+  {
+   "position": 85,
+   "title": "Generate Autonomous Business Insights with AI Agent and MCP Servers",
+   "link": "https://aws.amazon.com/blogs/machine-learning/generate-autonomous-business-insights-with-ai-agent-and-mcp-servers/",
+   "date": "2026-07-29T07:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services (AWS)"
+   }
+  },
+  {
+   "position": 86,
+   "title": "Flexera’s MCP server for Workload Optimization: Query Ocean and Elastigroup from your AI assistant",
+   "link": "https://www.flexera.com/blog/finops/blog-finops-flexera-mcp-server-ocean-elastigroup/",
+   "date": "2026-11-06T08:00:00.000Z",
+   "source": {
+    "name": "Flexera"
+   }
+  },
+  {
+   "position": 87,
+   "title": "The MCP server nobody inventoried",
+   "link": "https://www.scworld.com/perspective/the-mcp-server-nobody-inventoried",
+   "date": "2026-11-03T08:00:00.000Z",
+   "source": {
+    "name": "SC Media"
+   }
+  },
+  {
+   "position": 88,
+   "title": "Best MCP Servers for Stock Data 2026",
+   "link": "https://longbridge.com/en/academy/ai-investing/blog/the-best-mcp-servers-for-stock-market-data-in-2026-longbridge-ibkr-and-four-data-providers-compared-100787",
+   "date": "2026-11-26T08:00:00.000Z",
+   "source": {
+    "name": "Longbridge"
+   }
+  },
+  {
+   "position": 89,
+   "title": "Official MCP Python SDK Flaw Can Let Malicious Servers Steal OAuth Credentials",
+   "link": "https://thehackernews.com/2026/09/official-mcp-python-sdk-flaw-can-let.html",
+   "date": "2026-09-29T07:00:00.000Z",
+   "source": {
+    "name": "The Hacker News"
+   }
+  },
+  {
+   "position": 90,
+   "title": "Lab Thread's MCP server lets scientists ask their own AI assistant about lab records",
+   "link": "https://www.marketscale.com/industries/sciences/lab-threads-mcp-server-lets-scientists-ask-their-own-ai-assistant-about-lab-records",
+   "date": "2026-11-20T08:00:00.000Z",
+   "source": {
+    "name": "MarketScale"
+   }
+  },
+  {
+   "position": 91,
+   "title": "Anthropic Adds MCP Skills and Background Tasks to Claude",
+   "link": "https://www.techrepublic.com/article/news-anthropic-claude-mcp-skills-background-tasks/",
+   "date": "2026-11-26T18:31:49.000Z",
+   "source": {
+    "name": "TechRepublic"
+   }
+  },
+  {
+   "position": 92,
+   "title": "Grafana fixes critical SSRF flaw affecting Grafana MCP servers",
+   "link": "https://www.scworld.com/news/grafana-fixes-critical-ssrf-flaw-affecting-grafana-mcp-servers",
+   "date": "2026-09-03T07:00:00.000Z",
+   "source": {
+    "name": "SC Media"
+   }
+  },
+  {
+   "position": 93,
+   "title": "When English becomes exploit code: The hidden risk inside MCP servers",
+   "link": "https://www.scworld.com/resource/when-english-becomes-exploit-code-the-hidden-risk-inside-mcp-servers",
+   "date": "2026-09-10T07:00:00.000Z",
+   "source": {
+    "name": "SC Media"
+   }
+  },
+  {
+   "position": 94,
+   "title": "ChatGPT Connectors: Where They Went and How to Set Them Up",
+   "link": "https://felloai.com/chatgpt-connectors/",
+   "date": "2026-12-01T06:06:37.000Z",
+   "source": {
+    "name": "Fello AI"
+   }
+  },
+  {
+   "position": 95,
+   "title": "cTrader Lands in ChatGPT's App Directory Two Days After Match-Trader Joins Claude",
+   "link": "https://www.tradingview.com/news/financemagnates:af4ade812094b:0-ctrader-lands-in-chatgpt-s-app-directory-two-days-after-match-trader-joins-claude/",
+   "date": "2026-12-02T10:44:49.000Z",
+   "source": {
+    "name": "TradingView"
+   }
+  },
+  {
+   "position": 96,
+   "title": "OWASP Global AppSec: MCP security still a mind-boggling mess",
+   "link": "https://www.scworld.com/resource/owasp-global-appsec-mcp-security-still-a-mind-boggling-mess",
+   "date": "2026-11-13T08:00:00.000Z",
+   "source": {
+    "name": "SC Media"
+   }
+  },
+  {
+   "position": 97,
+   "title": "How I Built an AI Hive Mind With Claude Code, MCP, and Shared Memory",
+   "link": "https://hackernoon.com/how-i-built-an-ai-hive-mind-with-claude-code-mcp-and-shared-memory",
+   "date": "2026-12-01T04:52:57.000Z",
+   "source": {
+    "name": "HackerNoon"
+   }
+  },
+  {
+   "position": 98,
+   "title": "Introducing OAuth Support for AWS MCP Server",
+   "link": "https://aws.amazon.com/blogs/security/introducing-oauth-support-for-aws-mcp-server/",
+   "date": "2026-07-09T07:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services (AWS)"
+   }
+  },
+  {
+   "position": 99,
+   "title": "Cloudflare WriteGuard Brings Fine-Grained Security Controls for MCP Servers",
+   "link": "https://www.infoq.com/news/2026/08/cloudflare-writeguard-mcp-safety/",
+   "date": "2026-08-18T07:00:00.000Z",
+   "source": {
+    "name": "infoq.com"
+   }
+  },
+  {
+   "position": 100,
+   "title": "ToolHive: The open-source way to run any MCP server securely",
+   "link": "https://www.helpnetsecurity.com/2026/09/07/toolhive-open-source-mcp-server-security/",
+   "date": "2026-09-07T07:00:00.000Z",
+   "source": {
+    "name": "Help Net Security"
+   }
+  }
+ ]
+}

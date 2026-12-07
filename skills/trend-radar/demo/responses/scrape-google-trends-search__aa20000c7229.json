@@ -1,0 +1,80 @@
+{
+ "relatedQueries": {
+  "rising": [
+   {
+    "query": "awesome mcp servers",
+    "value": "Breakout",
+    "extractedValue": 191150,
+    "link": "https://trends.google.com/trends/explore?q=awesome+mcp+servers&date=today+1-m&geo=US"
+   },
+   {
+    "query": "vscode mcp servers",
+    "value": "+50%",
+    "extractedValue": 50,
+    "link": "https://trends.google.com/trends/explore?q=vscode+mcp+servers&date=today+1-m&geo=US"
+   }
+  ],
+  "top": [
+   {
+    "query": "best mcp servers",
+    "value": "100",
+    "extractedValue": 100,
+    "link": "https://trends.google.com/trends/explore?q=best+mcp+servers&date=today+1-m&geo=US"
+   },
+   {
+    "query": "claude mcp servers",
+    "value": "92",
+    "extractedValue": 92,
+    "link": "https://trends.google.com/trends/explore?q=claude+mcp+servers&date=today+1-m&geo=US"
+   },
+   {
+    "query": "what are mcp servers",
+    "value": "67",
+    "extractedValue": 67,
+    "link": "https://trends.google.com/trends/explore?q=what+are+mcp+servers&date=today+1-m&geo=US"
+   },
+   {
+    "query": "mcp server",
+    "value": "63",
+    "extractedValue": 63,
+    "link": "https://trends.google.com/trends/explore?q=mcp+server&date=today+1-m&geo=US"
+   },
+   {
+    "query": "mcp servers list",
+    "value": "32",
+    "extractedValue": 32,
+    "link": "https://trends.google.com/trends/explore?q=mcp+servers+list&date=today+1-m&geo=US"
+   },
+   {
+    "query": "claude code mcp servers",
+    "value": "32",
+    "extractedValue": 32,
+    "link": "https://trends.google.com/trends/explore?q=claude+code+mcp+servers&date=today+1-m&geo=US"
+   },
+   {
+    "query": "free mcp servers",
+    "value": "28",
+    "extractedValue": 28,
+    "link": "https://trends.google.com/trends/explore?q=free+mcp+servers&date=today+1-m&geo=US"
+   },
+   {
+    "query": "vscode mcp servers",
+    "value": "20",
+    "extractedValue": 20,
+    "link": "https://trends.google.com/trends/explore?q=vscode+mcp+servers&date=today+1-m&geo=US"
+   },
+   {
+    "query": "top mcp servers",
+    "value": "12",
+    "extractedValue": 12,
+    "link": "https://trends.google.com/trends/explore?q=top+mcp+servers&date=today+1-m&geo=US"
+   },
+   {
+    "query": "awesome mcp servers",
+    "value": "12",
+    "extractedValue": 12,
+    "link": "https://trends.google.com/trends/explore?q=awesome+mcp+servers&date=today+1-m&geo=US"
+   }
+  ]
+ }
+}

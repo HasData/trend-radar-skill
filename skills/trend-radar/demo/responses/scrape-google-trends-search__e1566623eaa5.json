@@ -1,0 +1,409 @@
+{
+ "interestOverTime": {
+  "timelineData": [
+   {
+    "date": "Nov 5, 2026",
+    "timestamp": "1793836800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "37",
+      "extractedValue": 37,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 6, 2026",
+    "timestamp": "1793923200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "66",
+      "extractedValue": 66,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 7, 2026",
+    "timestamp": "1794009600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "45",
+      "extractedValue": 45,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 8, 2026",
+    "timestamp": "1794096000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "49",
+      "extractedValue": 49,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 9, 2026",
+    "timestamp": "1794182400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "46",
+      "extractedValue": 46,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 10, 2026",
+    "timestamp": "1794268800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "41",
+      "extractedValue": 41,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 11, 2026",
+    "timestamp": "1794355200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "54",
+      "extractedValue": 54,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 12, 2026",
+    "timestamp": "1794441600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "57",
+      "extractedValue": 57,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 13, 2026",
+    "timestamp": "1794528000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "61",
+      "extractedValue": 61,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 14, 2026",
+    "timestamp": "1794614400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "36",
+      "extractedValue": 36,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 15, 2026",
+    "timestamp": "1794700800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "32",
+      "extractedValue": 32,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 16, 2026",
+    "timestamp": "1794787200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "39",
+      "extractedValue": 39,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 17, 2026",
+    "timestamp": "1794873600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "55",
+      "extractedValue": 55,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 18, 2026",
+    "timestamp": "1794960000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "49",
+      "extractedValue": 49,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 19, 2026",
+    "timestamp": "1795046400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "43",
+      "extractedValue": 43,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 20, 2026",
+    "timestamp": "1795132800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "54",
+      "extractedValue": 54,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 21, 2026",
+    "timestamp": "1795219200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "37",
+      "extractedValue": 37,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 22, 2026",
+    "timestamp": "1795305600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "100",
+      "extractedValue": 100,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 23, 2026",
+    "timestamp": "1795392000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "83",
+      "extractedValue": 83,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 24, 2026",
+    "timestamp": "1795478400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "51",
+      "extractedValue": 51,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 25, 2026",
+    "timestamp": "1795564800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "51",
+      "extractedValue": 51,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 26, 2026",
+    "timestamp": "1795651200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "98",
+      "extractedValue": 98,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 27, 2026",
+    "timestamp": "1795737600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "65",
+      "extractedValue": 65,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 28, 2026",
+    "timestamp": "1795824000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "41",
+      "extractedValue": 41,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 29, 2026",
+    "timestamp": "1795910400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "42",
+      "extractedValue": 42,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Nov 30, 2026",
+    "timestamp": "1795996800",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "46",
+      "extractedValue": 46,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 1, 2026",
+    "timestamp": "1796083200",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "53",
+      "extractedValue": 53,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 2, 2026",
+    "timestamp": "1796169600",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "59",
+      "extractedValue": 59,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 3, 2026",
+    "timestamp": "1796256000",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "47",
+      "extractedValue": 47,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 4, 2026",
+    "timestamp": "1796342400",
+    "isPartial": false,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "41",
+      "extractedValue": 41,
+      "hasData": true
+     }
+    ]
+   },
+   {
+    "date": "Dec 5, 2026",
+    "timestamp": "1796428800",
+    "isPartial": true,
+    "values": [
+     {
+      "query": "vibe coding",
+      "value": "34",
+      "extractedValue": 34,
+      "hasData": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,904 @@
+{
+ "newsResults": [
+  {
+   "position": 1,
+   "title": "AI Code Review Is the New Software Development Bottleneck",
+   "link": "https://www.bankinfosecurity.com/ai-code-review-new-software-development-bottleneck-a-33584",
+   "date": "2026-12-04T22:21:41.000Z",
+   "source": {
+    "name": "BankInfoSecurity"
+   }
+  },
+  {
+   "position": 2,
+   "title": "PARTNER CONTENT: Your coding agents are burying you in pull requests. Now what?",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
+   "date": "2026-12-04T16:00:00.000Z",
+   "source": {
+    "name": "The Register"
+   }
+  },
+  {
+   "position": 3,
+   "title": "GitHub Copilot brings multiple AI reviewers to the same code change",
+   "link": "https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/",
+   "date": "2026-12-01T11:03:12.000Z",
+   "source": {
+    "name": "Help Net Security"
+   }
+  },
+  {
+   "position": 4,
+   "title": "Product Managers Can Open AI-Written Pull Requests. Engineers Still Control the Merge",
+   "link": "https://koreatechdesk.com/ai-coding-agents-pull-request-governance",
+   "date": "2026-12-05T00:36:56.000Z",
+   "source": {
+    "name": "KoreaTechDesk"
+   }
+  },
+  {
+   "position": 5,
+   "title": "Sashiko 0.9.6 Now Provides First-Class AI Code Review For LLVM/Clang & Binutils-GDB",
+   "link": "https://www.phoronix.com/news/Sashiko-0.9.6",
+   "date": "2026-12-02T16:13:00.000Z",
+   "source": {
+    "name": "Phoronix"
+   }
+  },
+  {
+   "position": 6,
+   "title": "AI Code Review Tools: $24 a Seat vs $1 a Credit",
+   "link": "https://shattered.io/ai-code-review-tools-coderabbit-qodo-greptile-copilot-graphite-24-seat-vs-1-credit-2026/",
+   "date": "2026-11-28T15:20:08.000Z",
+   "source": {
+    "name": "shattered.io"
+   }
+  },
+  {
+   "position": 7,
+   "title": "When AI Writes the Code, Anthropic Wants AI Guarding the Merge",
+   "link": "https://devops.com/when-ai-writes-the-code-anthropic-wants-ai-guarding-the-merge",
+   "date": "2026-12-02T14:11:08.000Z",
+   "source": {
+    "name": "DevOps.com"
+   }
+  },
+  {
+   "position": 8,
+   "title": "Sashiko: Lessons from building an agentic code review system for Linux",
+   "link": "https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system",
+   "date": "2026-11-19T08:00:00.000Z",
+   "source": {
+    "name": "Google Cloud"
+   }
+  },
+  {
+   "position": 9,
+   "title": "Aviator's Ankit Jain: AI Writes the Code Now, and the Diff Is No Longer Where Review Happens",
+   "link": "https://finance.biggo.com/news/5a43e08b79946bdb",
+   "date": "2026-12-04T15:08:00.000Z",
+   "source": {
+    "name": "BigGo Finance"
+   }
+  },
+  {
+   "position": 10,
+   "title": "Indirect Prompt Injection in AI Coding Tools: The Attack Your IDE Can’t See",
+   "link": "https://www.ox.security/academy/code-security/indirect-prompt-injection-in-ai-coding-tools-the-attack-your-ide-cant-see/",
+   "date": "2026-12-03T09:26:20.000Z",
+   "source": {
+    "name": "OX Security"
+   }
+  },
+  {
+   "position": 11,
+   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+   "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+   "date": "2026-11-23T08:00:00.000Z",
+   "source": {
+    "name": "TechCrunch"
+   }
+  },
+  {
+   "position": 12,
+   "title": "AI coding is changing how software gets built. More observability helps teams stay ahead of risks.",
+   "link": "https://www.businessinsider.com/sc/dash0-survey-finds-ai-coding-gains-clash-with-reliability-risks",
+   "date": "2026-12-02T22:12:00.000Z",
+   "source": {
+    "name": "Business Insider"
+   }
+  },
+  {
+   "position": 13,
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "date": "2026-11-30T17:30:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 14,
+   "title": "AI Writes Code Faster Than You Can Review It. Now What?",
+   "link": "https://hackernoon.com/ai-writes-code-faster-than-you-can-review-it-now-what",
+   "date": "2026-11-26T08:00:00.000Z",
+   "source": {
+    "name": "HackerNoon"
+   }
+  },
+  {
+   "position": 15,
+   "title": "Bringing AI code governance into Kiro with Qodo",
+   "link": "https://aws.amazon.com/blogs/apn/bringing-ai-code-governance-into-kiro-with-qodo/",
+   "date": "2026-11-20T08:00:00.000Z",
+   "source": {
+    "name": "Amazon Web Services (AWS)"
+   }
+  },
+  {
+   "position": 16,
+   "title": "How Fortune 500 software giant Intuit rebuilt jobs around AI agents—and moved past a standoff",
+   "link": "https://fortune.com/2026/12/03/intuit-ai-agents-riot-jobs-fortune-500-cto-alex-balazs/",
+   "date": "2026-12-03T16:10:00.000Z",
+   "source": {
+    "name": "Fortune"
+   }
+  },
+  {
+   "position": 17,
+   "title": "If we stop reading the code, what do we read?",
+   "link": "https://thenewstack.io/ai-agent-code-review/",
+   "date": "2026-11-21T08:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 18,
+   "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+   "link": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+   "date": "2026-12-04T09:17:04.000Z",
+   "source": {
+    "name": "Help Net Security"
+   }
+  },
+  {
+   "position": 19,
+   "title": "AI Coding’s Real Bottleneck Isn’t Code Review",
+   "link": "https://devops.com/ai-codings-real-bottleneck-isnt-code-review",
+   "date": "2026-11-13T08:00:00.000Z",
+   "source": {
+    "name": "DevOps.com"
+   }
+  },
+  {
+   "position": 20,
+   "title": "GitHub scans the code your pull request never touched",
+   "link": "https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/",
+   "date": "2026-12-03T11:03:16.000Z",
+   "source": {
+    "name": "Help Net Security"
+   }
+  },
+  {
+   "position": 21,
+   "title": "Anthropic: Agentic Code Review Finds 11 of 21 Logic Bugs Blind",
+   "link": "https://aiweekly.co/alerts/anthropic-agentic-code-review-finds-11-of-21-logic-bugs-blind",
+   "date": "2026-12-03T10:57:17.000Z",
+   "source": {
+    "name": "AI Weekly"
+   }
+  },
+  {
+   "position": 22,
+   "title": "Code Review Tools: Copilot Setup in 12 Steps, 80 Min [2026]",
+   "link": "https://shattered.io/code-review-tools-copilot-setup-12-steps-80-min-2026/",
+   "date": "2026-11-30T01:42:19.000Z",
+   "source": {
+    "name": "shattered.io"
+   }
+  },
+  {
+   "position": 23,
+   "title": "Anthropic Finds Agentic Code Review Beats Fuzzing on Logic Bug Tests",
+   "link": "https://www.unite.ai/anthropic-finds-agentic-code-review-beats-fuzzing-on-logic-bug-tests/",
+   "date": "2026-12-02T20:48:03.000Z",
+   "source": {
+    "name": "Unite.AI"
+   }
+  },
+  {
+   "position": 24,
+   "title": "Secure code review checklist: 90+ checks for every pull request, mapped to OWASP",
+   "link": "https://www.endorlabs.com/learn/secure-code-review-checklist",
+   "date": "2026-11-12T08:00:00.000Z",
+   "source": {
+    "name": "Endor Labs"
+   }
+  },
+  {
+   "position": 25,
+   "title": "Human Code Review Is Now a Liability | Daniel Spangenberg｜MTS",
+   "link": "https://finance.biggo.com/podcast/6c84a5c30bd8f19d",
+   "date": "2026-12-01T20:20:57.000Z",
+   "source": {
+    "name": "finance.biggo.com"
+   }
+  },
+  {
+   "position": 26,
+   "title": "ReviewBench: An open benchmark for AI code review",
+   "link": "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
+   "date": "2026-10-05T07:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 27,
+   "title": "Copilot code review billing will default to the organization",
+   "link": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+   "date": "2026-11-25T22:18:03.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 28,
+   "title": "Efficiency gains from AI coding can be lost in review",
+   "link": "https://techinformed.com/efficiency-gains-from-ai-coding-can-be-lost-in-review/",
+   "date": "2026-11-27T17:45:26.000Z",
+   "source": {
+    "name": "TechInformed"
+   }
+  },
+  {
+   "position": 29,
+   "title": "AI Can Generate Code. Engineering Still Has to Prove It.",
+   "link": "https://www.unite.ai/ai-generated-code-verification-governance/",
+   "date": "2026-11-30T16:17:17.000Z",
+   "source": {
+    "name": "Unite.AI"
+   }
+  },
+  {
+   "position": 30,
+   "title": "Cursor Origin vs GitHub: AI Code Hosting Launch [2026]",
+   "link": "https://shattered.io/cursor-origin-github-outage-launch-2026/",
+   "date": "2026-11-30T08:00:00.000Z",
+   "source": {
+    "name": "shattered.io"
+   }
+  },
+  {
+   "position": 31,
+   "title": "Why a Single AI Code Reviewer Can Miss Bugs, Especially When It Wrote the Code",
+   "link": "https://www.tekedia.com/why-a-single-ai-code-reviewer-can-miss-bugs-especially-when-it-wrote-the-code/",
+   "date": "2026-11-30T20:10:43.000Z",
+   "source": {
+    "name": "Tekedia"
+   }
+  },
+  {
+   "position": 32,
+   "title": "GitHub Copilot code review: Releases, Features, Pricing and Updates",
+   "link": "https://superpowerdaily.com/products/github-copilot-code-review",
+   "date": "2026-11-30T21:44:31.000Z",
+   "source": {
+    "name": "Superpower Daily"
+   }
+  },
+  {
+   "position": 33,
+   "title": "Ramp’s CTO Says AI Agents Now Write, Review and Approve Code—Humans Still Own the Merge",
+   "link": "https://finance.biggo.com/news/766b9dd94f37fe08",
+   "date": "2026-12-02T18:08:00.000Z",
+   "source": {
+    "name": "BigGo Finance"
+   }
+  },
+  {
+   "position": 34,
+   "title": "QCon San Francisco 2026: How to Kill the Code Review",
+   "link": "https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/",
+   "date": "2026-11-26T17:31:07.000Z",
+   "source": {
+    "name": "infoq.com"
+   }
+  },
+  {
+   "position": 35,
+   "title": "AI Code Review Tools for 2026: A Buyer's Guide",
+   "link": "https://www.wiz.io/academy/application-security/ai-code-review-tools",
+   "date": "2026-10-23T07:00:00.000Z",
+   "source": {
+    "name": "wiz.io"
+   }
+  },
+  {
+   "position": 36,
+   "title": "Oak National Academy shelves AI-built lesson media feature after design review",
+   "link": "https://www.edtechinnovationhub.com/news/oak-national-academy-shelves-ai-built-lesson-media-feature-after-design-review",
+   "date": "2026-12-01T01:02:32.000Z",
+   "source": {
+    "name": "EdTech Innovation Hub"
+   }
+  },
+  {
+   "position": 37,
+   "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
+   "link": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/",
+   "date": "2026-11-27T14:36:31.000Z",
+   "source": {
+    "name": "infoq.com"
+   }
+  },
+  {
+   "position": 38,
+   "title": "Linro's Daniel Spangenberg says human code review is now a liability as agents write 80% of infrastructure",
+   "link": "https://finance.biggo.com/news/6c84a5c30bd8f19d",
+   "date": "2026-12-01T21:08:00.000Z",
+   "source": {
+    "name": "BigGo Finance"
+   }
+  },
+  {
+   "position": 39,
+   "title": "Agentic Code Review Finds Logic Bugs: 11 of 21 Blind",
+   "link": "https://explainx.ai/blog/anthropic-finding-logic-bugs-agentic-code-review-beats-fuzzing-symbolic-execution-december-2026",
+   "date": "2026-12-03T00:00:00.000Z",
+   "source": {
+    "name": "explainx.ai"
+   }
+  },
+  {
+   "position": 40,
+   "title": "AI Code Review and the End of Reviewing Every Change",
+   "link": "https://semgrep.dev/blog/2026/end-is-nigh-for-code-review/",
+   "date": "2026-10-09T07:00:00.000Z",
+   "source": {
+    "name": "Semgrep"
+   }
+  },
+  {
+   "position": 41,
+   "title": "Andrew Ng: AI Now Writes the Code, but 'Replacement Anxiety' Is Overblown",
+   "link": "https://finance.biggo.com/news/d65eb9cd-c5dc-4528-8e94-c8840e9aa155",
+   "date": "2026-12-01T15:55:00.000Z",
+   "source": {
+    "name": "BigGo Finance"
+   }
+  },
+  {
+   "position": 42,
+   "title": "Veracode Joins NVIDIA Nemotron Push for Safer AI Code",
+   "link": "https://appdevelopermagazine.com/veracode-joins-nvidia-nemotron-push-for-safer-ai-code/",
+   "date": "2026-12-02T13:44:22.000Z",
+   "source": {
+    "name": "App Developer Magazine"
+   }
+  },
+  {
+   "position": 43,
+   "title": "Anthropic’s Claude Ship tackles the pull request bottleneck created by AI coding agents",
+   "link": "https://thenewstack.io/claude-ship-automated-approvals/",
+   "date": "2026-11-24T08:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 44,
+   "title": "AI Code Review at Scale: LinkedIn's Multi-Agent Approach",
+   "link": "https://www.infoq.com/news/2026/08/linkedin-ai-code-review/",
+   "date": "2026-08-22T07:00:00.000Z",
+   "source": {
+    "name": "infoq.com"
+   }
+  },
+  {
+   "position": 45,
+   "title": "Will Junior Engineers Learn Enough in an AI-First Coding World?",
+   "link": "https://spectrum.ieee.org/ai-code-review-software-engineers",
+   "date": "2026-09-08T07:00:00.000Z",
+   "source": {
+    "name": "IEEE Spectrum"
+   }
+  },
+  {
+   "position": 46,
+   "title": "AI Programming Tools Have Reached the Critical Stage: It's Their Turn to \"Clean Up the Mess\"",
+   "link": "https://eu.36kr.com/en/p/4096064876910464",
+   "date": "2026-12-03T09:03:38.000Z",
+   "source": {
+    "name": "36Kr"
+   }
+  },
+  {
+   "position": 47,
+   "title": "Fighting Slop — Ankit Jain, Aviator｜AI Engineer",
+   "link": "https://finance.biggo.com/podcast/5a43e08b79946bdb",
+   "date": "2026-12-03T17:41:22.000Z",
+   "source": {
+    "name": "finance.biggo.com"
+   }
+  },
+  {
+   "position": 48,
+   "title": "Copilot tops GitHub's own AI code review benchmark. An independent one tells a different story.",
+   "link": "https://thenewstack.io/github-reviewbench-code-review/",
+   "date": "2026-10-06T07:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 49,
+   "title": "How Accurate Is AI Code Review? False Positives, Recall, and Trust",
+   "link": "https://www.augmentcode.com/guides/ai-code-review-accuracy",
+   "date": "2026-09-08T07:00:00.000Z",
+   "source": {
+    "name": "Augment Code"
+   }
+  },
+  {
+   "position": 50,
+   "title": "The Next Frontier in AI-Enabled Coding: Scaling Development",
+   "link": "https://cacm.acm.org/news/the-next-frontier-in-ai-enabled-coding-scaling-development/",
+   "date": "2026-11-20T18:52:46.000Z",
+   "source": {
+    "name": "Communications of the ACM"
+   }
+  },
+  {
+   "position": 51,
+   "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes",
+   "link": "https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/",
+   "date": "2026-11-23T08:00:00.000Z",
+   "source": {
+    "name": "MarkTechPost"
+   }
+  },
+  {
+   "position": 52,
+   "title": "AI broke code review. Two experts disagree on what replaces it.",
+   "link": "https://thenewstack.io/ai-code-review-pipelines/",
+   "date": "2026-09-08T07:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 53,
+   "title": "Less time on code, more time on architecture",
+   "link": "https://www.clay.com/blog/code-reviews-agents",
+   "date": "2026-11-12T16:00:15.000Z",
+   "source": {
+    "name": "Clay"
+   }
+  },
+  {
+   "position": 54,
+   "title": "AWS Ops Agent Risk Analysis Now Generally Available",
+   "link": "https://appdevelopermagazine.com/aws-ops-agent-risk-analysis-now-generally-available/",
+   "date": "2026-12-03T22:31:25.000Z",
+   "source": {
+    "name": "App Developer Magazine"
+   }
+  },
+  {
+   "position": 55,
+   "title": "Where the software development bottleneck went",
+   "link": "https://www.infoworld.com/article/4252718/where-the-software-development-bottleneck-went.html",
+   "date": "2026-11-25T08:00:00.000Z",
+   "source": {
+    "name": "InfoWorld"
+   }
+  },
+  {
+   "position": 56,
+   "title": "Anthropic’s Claude Ship Lets AI Write, Review and Approve Its Own Code",
+   "link": "https://tech.yahoo.com/ai/claude/articles/anthropic-claude-ship-lets-ai-214602372.html",
+   "date": "2026-11-24T08:00:00.000Z",
+   "source": {
+    "name": "Yahoo Tech"
+   }
+  },
+  {
+   "position": 57,
+   "title": "Best AI SAST tools in 2027: 9 options ranked and compared",
+   "link": "https://www.endorlabs.com/learn/best-ai-sast-tools",
+   "date": "2026-11-10T08:00:00.000Z",
+   "source": {
+    "name": "Endor Labs"
+   }
+  },
+  {
+   "position": 58,
+   "title": "Best code security review tools in 2027 for first-party and AI-generated code",
+   "link": "https://www.endorlabs.com/learn/best-code-security-review-tools",
+   "date": "2026-11-05T08:00:00.000Z",
+   "source": {
+    "name": "Endor Labs"
+   }
+  },
+  {
+   "position": 59,
+   "title": "GitHub Copilot code review launches new multi-agent tiers",
+   "link": "https://techgig.com/news/ai/github-copilot-code-review-launches-new-multi-agent-tiers/136310414",
+   "date": "2026-12-01T03:18:49.000Z",
+   "source": {
+    "name": "TechGig"
+   }
+  },
+  {
+   "position": 60,
+   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+   "link": "https://tech.yahoo.com/ai/claude/articles/anthropic-launches-claude-ship-letting-220550886.html",
+   "date": "2026-11-23T22:05:50.000Z",
+   "source": {
+    "name": "Yahoo Tech"
+   }
+  },
+  {
+   "position": 61,
+   "title": "AI Coding Tools Without Company Context Cost Businesses Thousands of Engineering Hours to Fix, DesignVerse Report Finds",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-coding-tools-without-company-084900700.html",
+   "date": "2026-11-24T08:49:00.000Z",
+   "source": {
+    "name": "Yahoo Finance"
+   }
+  },
+  {
+   "position": 62,
+   "title": "AI Impact on Software Engineers: Senior vs Junior in the 2026 Data",
+   "link": "https://agentspulse.github.io/tutorials/ai-impact-on-software-engineers/",
+   "date": "2026-11-20T08:00:00.000Z",
+   "source": {
+    "name": "GitHub"
+   }
+  },
+  {
+   "position": 63,
+   "title": "AI is writing more research code Who is reviewing it?",
+   "link": "https://blogs.worldbank.org/en/impactevaluations/ai-is-writing-more-research-code---who-is-reviewing-it--",
+   "date": "2026-11-03T17:37:30.000Z",
+   "source": {
+    "name": "World Bank Blogs"
+   }
+  },
+  {
+   "position": 64,
+   "title": "Beyond code generation: A developer’s guide to agentic engineering",
+   "link": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
+   "date": "2026-11-06T08:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 65,
+   "title": "Netflix at QConSF 2026: Retrofitting the SDLC for AI Coding Agents",
+   "link": "https://www.infoq.com/news/2026/11/netflix-sdlc-ai-coding-agents/",
+   "date": "2026-11-23T08:00:00.000Z",
+   "source": {
+    "name": "infoq.com"
+   }
+  },
+  {
+   "position": 66,
+   "title": "Staying Ahead of Adversarial AI Through Agentic Source Code Review",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/staying-ahead-of-adversarial-ai-through-agentic-source-code-review",
+   "date": "2026-08-18T07:00:00.000Z",
+   "source": {
+    "name": "Google Cloud"
+   }
+  },
+  {
+   "position": 67,
+   "title": "How AI coding agents are changing Git workflows and code reviews",
+   "link": "https://www.developer-tech.com/news/ai-coding-agents-git-workflows-code-reviews/",
+   "date": "2026-11-10T10:10:47.000Z",
+   "source": {
+    "name": "Developer Tech News"
+   }
+  },
+  {
+   "position": 68,
+   "title": "AI Code Review on GitHub Actions: 12 Steps, 75 Min [2026]",
+   "link": "https://shattered.io/ai-code-review-github-actions-semgrep-reviewdog-12-steps-2026/",
+   "date": "2026-11-04T08:00:00.000Z",
+   "source": {
+    "name": "shattered.io"
+   }
+  },
+  {
+   "position": 69,
+   "title": "AI Code Review Tools: Bugbot Beats Codex, 5 Rivals [2026]",
+   "link": "https://shattered.io/ai-code-review-tools-bugbot-vs-codex-2026/",
+   "date": "2026-10-19T07:00:00.000Z",
+   "source": {
+    "name": "shattered.io"
+   }
+  },
+  {
+   "position": 70,
+   "title": "AI broke code review. What about knowledge sharing?",
+   "link": "https://thenewstack.io/ai-code-review-cognitive-debt/",
+   "date": "2026-08-19T07:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 71,
+   "title": "Cohere buys AI code review startup Cubic as acquisition spree continues",
+   "link": "https://betakit.com/cohere-buys-ai-code-review-startup-cubic-as-acquisition-spree-continues/",
+   "date": "2026-11-13T08:00:00.000Z",
+   "source": {
+    "name": "BetaKit"
+   }
+  },
+  {
+   "position": 72,
+   "title": "Code review is burning out your best engineers",
+   "link": "https://thenewstack.io/ai-code-review-burnout/",
+   "date": "2026-09-18T07:00:00.000Z",
+   "source": {
+    "name": "The New Stack"
+   }
+  },
+  {
+   "position": 73,
+   "title": "Claude AI can review pull requests and ship fixes on its own now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+   "date": "2026-11-23T08:00:00.000Z",
+   "source": {
+    "name": "The Verge"
+   }
+  },
+  {
+   "position": 74,
+   "title": "Build once, run on any agent: A practical guide to agent skills",
+   "link": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+   "date": "2026-11-12T08:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 75,
+   "title": "Claude Code Review: How It Works and Where Cosmos Wins",
+   "link": "https://www.augmentcode.com/guides/claude-code-review-how-it-works",
+   "date": "2026-09-04T07:00:00.000Z",
+   "source": {
+    "name": "Augment Code"
+   }
+  },
+  {
+   "position": 76,
+   "title": "AI coding agents generate more code, but not more software",
+   "link": "https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/",
+   "date": "2026-10-09T07:00:00.000Z",
+   "source": {
+    "name": "Ars Technica"
+   }
+  },
+  {
+   "position": 77,
+   "title": "Claude Ship puts AI at the helm of pull request approvals",
+   "link": "https://www.theregister.com/ai-and-ml/2026/11/24/claude-ship-puts-ai-at-the-helm-of-pull-request-approvals/5311883",
+   "date": "2026-11-24T08:00:00.000Z",
+   "source": {
+    "name": "The Register"
+   }
+  },
+  {
+   "position": 78,
+   "title": "Stop Blaming Code Review for AI’s Delivery Problem",
+   "link": "https://sdtimes.com/software-testing/stop-blaming-code-review-for-ais-delivery-problem/",
+   "date": "2026-10-29T19:23:11.000Z",
+   "source": {
+    "name": "SD Times"
+   }
+  },
+  {
+   "position": 79,
+   "title": "Sashiko AI Introducing Linux Performance Specialist Review Stage",
+   "link": "https://www.phoronix.com/news/Sashiko-AI-Performance-Review",
+   "date": "2026-11-21T08:00:00.000Z",
+   "source": {
+    "name": "Phoronix"
+   }
+  },
+  {
+   "position": 80,
+   "title": "Atlassian: AI makes code cheaper, bottleneck shifts",
+   "link": "https://www.techzine.eu/news/devops/145912/atlassian-ai-makes-code-cheaper-bottleneck-shifts/",
+   "date": "2026-11-19T08:00:00.000Z",
+   "source": {
+    "name": "Techzine Global"
+   }
+  },
+  {
+   "position": 81,
+   "title": "Leverage Code Review for Sustainable AI Coding Development",
+   "link": "https://cacm.acm.org/news/leverage-code-review-for-sustainable-ai-coding-development/",
+   "date": "2026-09-04T07:00:00.000Z",
+   "source": {
+    "name": "Communications of the ACM"
+   }
+  },
+  {
+   "position": 82,
+   "title": "Doing The Right Thing: Accountability In The Age Of AI Coding Summary",
+   "link": "https://www.infoq.com/podcasts/accountability-age-ai-coding-summary/",
+   "date": "2026-11-13T08:00:00.000Z",
+   "source": {
+    "name": "infoq.com"
+   }
+  },
+  {
+   "position": 83,
+   "title": "AI Code Generation for Security, Quality, and Maintainability | College of Engineering",
+   "link": "https://www.bu.edu/eng/2026/11/04/ai-code-generation-for-security-quality-maintainability/",
+   "date": "2026-11-04T08:00:00.000Z",
+   "source": {
+    "name": "Boston University"
+   }
+  },
+  {
+   "position": 84,
+   "title": "Kiro launches a shared, self-learning AI workspace to help teams ship software faster",
+   "link": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+   "date": "2026-12-01T03:38:07.000Z",
+   "source": {
+    "name": "About Amazon"
+   }
+  },
+  {
+   "position": 85,
+   "title": "Sonar CEO Tariq Shaukat says AI software factories need human help",
+   "link": "https://techgig.com/news/ai/sonar-ceo-tariq-shaukat-says-ai-software-factories-need-human-help/136397844",
+   "date": "2026-12-03T11:30:05.000Z",
+   "source": {
+    "name": "TechGig"
+   }
+  },
+  {
+   "position": 86,
+   "title": "Anthropic Makes Code Review for Claude Code Generally Available",
+   "link": "https://www.unite.ai/anthropic-makes-code-review-for-claude-code-generally-available/",
+   "date": "2026-10-15T07:00:00.000Z",
+   "source": {
+    "name": "Unite.AI"
+   }
+  },
+  {
+   "position": 87,
+   "title": "The code review crisis and how you should rebuild review models",
+   "link": "https://www.cio.com/article/4207438/the-code-review-crisis-and-how-you-should-rebuild-review-models.html",
+   "date": "2026-08-11T07:00:00.000Z",
+   "source": {
+    "name": "CIO"
+   }
+  },
+  {
+   "position": 88,
+   "title": "Cohere Acquires AI Code Reviewer cubic and Bug Finder AISLE; Air-Gapped Results Unpublished",
+   "link": "https://www.techtimes.com/articles/330774/20261116/cohere-acquires-ai-code-reviewer-cubic-bug-finder-aisle-air-gapped-results-unpublished.htm",
+   "date": "2026-11-16T08:00:00.000Z",
+   "source": {
+    "name": "Tech Times"
+   }
+  },
+  {
+   "position": 89,
+   "title": "Best AI Testing Agent, Amikoo, Takes E2E Testing Beyond AI Code Review So Teams Can Verify Every Pull Request",
+   "link": "https://www.usatoday.com/press-release/story/57201/best-ai-testing-agent-amikoo-takes-e2e-testing-beyond-ai-code-review-so-teams-can-verify-every-pull-request/",
+   "date": "2026-11-11T08:00:00.000Z",
+   "source": {
+    "name": "USA Today"
+   }
+  },
+  {
+   "position": 90,
+   "title": "Cutting our inference bill by 68% by being obsessive about optimization",
+   "link": "https://blog.cloudflare.com/obsessive-inference-optimization/",
+   "date": "2026-10-19T07:00:00.000Z",
+   "source": {
+    "name": "Cloudflare Blog"
+   }
+  },
+  {
+   "position": 91,
+   "title": "Anthropic expands Claude Code’s review tools with automated fixes and approvals",
+   "link": "https://tech.yahoo.com/ai/claude/articles/anthropic-expands-claude-code-review-205112180.html",
+   "date": "2026-11-26T20:51:12.000Z",
+   "source": {
+    "name": "Yahoo Tech"
+   }
+  },
+  {
+   "position": 92,
+   "title": "Copilot code review: API management and review overview updates",
+   "link": "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates/",
+   "date": "2026-11-06T08:00:00.000Z",
+   "source": {
+    "name": "The GitHub Blog"
+   }
+  },
+  {
+   "position": 93,
+   "title": "Ramp's CTO merges hundreds of pull requests with an AI coding agent",
+   "link": "https://news.lavx.hu/article/ramp-s-cto-merges-hundreds-of-pull-requests-with-an-ai-coding-agent",
+   "date": "2026-12-03T03:12:33.000Z",
+   "source": {
+    "name": "news.lavx.hu"
+   }
+  },
+  {
+   "position": 94,
+   "title": "Qodo v3.1: Governing AI Code Review Before Noise Kills Adoption",
+   "link": "https://futurumgroup.com/insights/qodo-v31-governing-ai-code-review-before-noise-kills-adoption/",
+   "date": "2026-10-19T12:13:13.000Z",
+   "source": {
+    "name": "The Futurum Group"
+   }
+  },
+  {
+   "position": 95,
+   "title": "AI Code Quality: What Engineering Leaders Should Actually Measure",
+   "link": "https://www.augmentcode.com/guides/ai-code-quality-metrics",
+   "date": "2026-09-09T07:00:00.000Z",
+   "source": {
+    "name": "Augment Code"
+   }
+  },
+  {
+   "position": 96,
+   "title": "Indosat deploys agentic AI and digital twins across 55,000 network sites",
+   "link": "https://techgig.com/news/ai/indosat-deploys-agentic-ai-and-digital-twins-across-55000-network-sites/136412354",
+   "date": "2026-12-04T08:03:45.000Z",
+   "source": {
+    "name": "TechGig"
+   }
+  },
+  {
+   "position": 97,
+   "title": "I Built an AI Code Review Agent That Scales Architect-Level Standards Across Every Pull Request",
+   "link": "https://hackernoon.com/i-built-an-ai-code-review-agent-that-scales-architect-level-standards-across-every-pull-request",
+   "date": "2026-08-19T07:00:00.000Z",
+   "source": {
+    "name": "HackerNoon"
+   }
+  },
+  {
+   "position": 98,
+   "title": "Anthropic’s Claude Ship goes beyond AI coding to let agents approve, push code: How it works",
+   "link": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-ship-ai-agents-beyond-coding-10976453/",
+   "date": "2026-11-25T08:00:00.000Z",
+   "source": {
+    "name": "The Indian Express"
+   }
+  },
+  {
+   "position": 99,
+   "title": "The Real Cost of AI Code Shows Up 30 Days Later",
+   "link": "https://cacm.acm.org/blogcacm/the-real-cost-of-ai-code-shows-up-30-days-later/",
+   "date": "2026-11-04T08:00:00.000Z",
+   "source": {
+    "name": "Communications of the ACM"
+   }
+  },
+  {
+   "position": 100,
+   "title": "AxiomStudio Launches Vera, an Unlimited AI Code Review Agent",
+   "link": "https://www.usatoday.com/press-release/story/55907/axiomstudio-launches-vera-an-unlimited-ai-code-review-agent/",
+   "date": "2026-11-05T08:00:00.000Z",
+   "source": {
+    "name": "USA Today"
+   }
+  }
+ ]
+}

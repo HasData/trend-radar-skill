@@ -1,0 +1,288 @@
+{
+ "videoResults": [
+  {
+   "videoId": "tPkrKJ923aU",
+   "title": "How I Review AI Code In A Software Factory (5 Tactics)",
+   "link": "https://www.youtube.com/watch?v=tPkrKJ923aU&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 36567,
+   "publishedDate": "3d ago",
+   "length": "17:27",
+   "channel": {
+    "name": "Owain Lewis"
+   }
+  },
+  {
+   "videoId": "JH_5BoTFeps",
+   "title": "The New Coding Roadmap for Beginners (AI Changed Everything)",
+   "link": "https://www.youtube.com/watch?v=JH_5BoTFeps&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 69149,
+   "publishedDate": "6d ago",
+   "length": "17:37",
+   "channel": {
+    "name": "Tech With Tim"
+   }
+  },
+  {
+   "videoId": "xdQGpz2vHfo",
+   "title": "How I Found 20+ Security Holes in My AI Code",
+   "link": "https://www.youtube.com/watch?v=xdQGpz2vHfo&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 994,
+   "publishedDate": "3d ago",
+   "length": "9:44",
+   "channel": {
+    "name": "Eric Roby"
+   }
+  },
+  {
+   "videoId": "bNvP6SkBs38",
+   "title": "Gitar, AI code review on Azure DevOps",
+   "link": "https://www.youtube.com/watch?v=bNvP6SkBs38&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 42,
+   "publishedDate": "1d ago",
+   "length": "5:07",
+   "channel": {
+    "name": "Sonar"
+   }
+  },
+  {
+   "videoId": "_CefsgZzVKs",
+   "title": "[#687] What Happens After You Ship an AI Code Reviewer: Lessons from Dropbox - Dmytro Kovalenko",
+   "link": "https://www.youtube.com/watch?v=_CefsgZzVKs&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 535,
+   "publishedDate": "4d ago",
+   "length": "38:25",
+   "channel": {
+    "name": "SysOps / DevOps Polska"
+   }
+  },
+  {
+   "videoId": "cXMvKu3czwE",
+   "title": "Webinar: State of Code Developer Survey | AI Code Review Gaps",
+   "link": "https://www.youtube.com/watch?v=cXMvKu3czwE&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 9,
+   "publishedDate": "3h ago",
+   "length": "45:38",
+   "channel": {
+    "name": "Sonar"
+   }
+  },
+  {
+   "videoId": "ftPrTJdeSv8",
+   "title": "Claude Ship: AI Code Review, Fixes and Policy-Based Approval",
+   "link": "https://www.youtube.com/watch?v=ftPrTJdeSv8&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 9,
+   "publishedDate": "1d ago",
+   "length": "7:05",
+   "channel": {
+    "name": "CosmoX"
+   }
+  },
+  {
+   "videoId": "MPW6zIxy3M8",
+   "title": "How to Review AI-Generated Code Like a Software Engineer (7 Things You MUST Check!) | Intellipaat",
+   "link": "https://www.youtube.com/watch?v=MPW6zIxy3M8&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 3277,
+   "publishedDate": "2d ago",
+   "length": "11:55",
+   "channel": {
+    "name": "Intellipaat"
+   }
+  },
+  {
+   "videoId": "DfsIqHwNS40",
+   "title": "Stop Reading the Diffs: Building a Robot Army to Review AI Code with Conor Bronsdon",
+   "link": "https://www.youtube.com/watch?v=DfsIqHwNS40&pp=ygUOYWkgY29kZSByZXZpZXc%3D",
+   "views": 97,
+   "publishedDate": "4d ago",
+   "length": "52:02",
+   "channel": {
+    "name": "The Enterprise AI Show"
+   }
+  }
+ ],
+ "shortsResults": [
+  {
+   "shorts": [
+    {
+     "title": "CodeRabbit: AI code review you can trust #shorts",
+     "link": "https://www.youtube.com/shorts/DySyNNEsL0k",
+     "videoId": "DySyNNEsL0k",
+     "views": 57,
+     "viewsOriginal": "57 views · 10h ago"
+    },
+    {
+     "title": "Alibaba's AI Code Reviewer Beats Claude Code on Precision | Open Code Review",
+     "link": "https://www.youtube.com/shorts/V1b3sXJBf-s",
+     "videoId": "V1b3sXJBf-s",
+     "views": 62,
+     "viewsOriginal": "62 views · 9h ago"
+    },
+    {
+     "title": "Alibaba's AI code reviewer: 57,325 stars in 196 days",
+     "link": "https://www.youtube.com/shorts/_yfxZ-5hyuM",
+     "videoId": "_yfxZ-5hyuM",
+     "views": 30,
+     "viewsOriginal": "30 views · 6h ago"
+    },
+    {
+     "title": "Who Checks Your AI’s Code? Run Alibaba’s Open Code Review in Claude Code",
+     "link": "https://www.youtube.com/shorts/vUcmtOyW7NM",
+     "videoId": "vUcmtOyW7NM",
+     "views": 871,
+     "viewsOriginal": "871 views · 21h ago"
+    },
+    {
+     "title": "Guess the #1 AI Code Review Tool of 2027 #shorts",
+     "link": "https://www.youtube.com/shorts/BhiVS7FvVp4",
+     "videoId": "BhiVS7FvVp4",
+     "views": 72,
+     "viewsOriginal": "72 views · 22h ago"
+    }
+   ]
+  },
+  {
+   "shorts": [
+    {
+     "title": "The AI Code Review That Went Quiet",
+     "link": "https://www.youtube.com/shorts/WoBcqZ9ONyQ",
+     "videoId": "WoBcqZ9ONyQ",
+     "views": 12,
+     "viewsOriginal": "12 views · 1d ago"
+    },
+    {
+     "title": "AI Code Review: Why Your Agents Made Shipping Slower",
+     "link": "https://www.youtube.com/shorts/REuy4rMAxv8",
+     "videoId": "REuy4rMAxv8",
+     "views": 381,
+     "viewsOriginal": "381 views · 23h ago"
+    },
+    {
+     "title": "AI Code Review Findings vs Merge Risk: Should This PR Merge? — Itamar Friedman",
+     "link": "https://www.youtube.com/shorts/2fy7XmFq9qU",
+     "videoId": "2fy7XmFq9qU",
+     "views": 0,
+     "viewsOriginal": "No views · 1h ago"
+    },
+    {
+     "title": "Put a dedicated AI code reviewer in your terminal. | alibaba/open-code-review",
+     "link": "https://www.youtube.com/shorts/UPiDM_WjLmM",
+     "videoId": "UPiDM_WjLmM",
+     "views": 33,
+     "viewsOriginal": "33 views · 1d ago"
+    },
+    {
+     "title": "Alibaba's Free AI Code Reviewer (Open Source) #opensource #aitools #coding #logo #ai #tech",
+     "link": "https://www.youtube.com/shorts/SGeJukyLDYs",
+     "videoId": "SGeJukyLDYs",
+     "views": 267,
+     "viewsOriginal": "267 views · 1d ago"
+    },
+    {
+     "title": "100,000 lines of AI code in 25 PRs. Do you review it? #codereview",
+     "link": "https://www.youtube.com/shorts/TC35kpCIpPE",
+     "videoId": "TC35kpCIpPE",
+     "views": 108,
+     "viewsOriginal": "108 views · 1h ago"
+    },
+    {
+     "title": "When Your Entire Code Review Team Is the Same AI",
+     "link": "https://www.youtube.com/shorts/R3Chp4Yzla8",
+     "videoId": "R3Chp4Yzla8",
+     "views": 1100,
+     "viewsOriginal": "1.1K views · 11h ago"
+    },
+    {
+     "title": "I made my AI agent a code reviewer. It fixed 38 files (Claude Code subagents) 💀",
+     "link": "https://www.youtube.com/shorts/i3KIvFlWjDM",
+     "videoId": "i3KIvFlWjDM",
+     "views": 38,
+     "viewsOriginal": "38 views · 1d ago"
+    },
+    {
+     "title": "Why Claude Code Is Destroying The Competition #claudecode #ai",
+     "link": "https://www.youtube.com/shorts/5te6eJMpdbA",
+     "videoId": "5te6eJMpdbA",
+     "views": 1200,
+     "viewsOriginal": "1.2K views · 1d ago"
+    },
+    {
+     "title": "Copilot Code Review Adaptive: Review Depth That Fits Each Pull Request",
+     "link": "https://www.youtube.com/shorts/pde03FT6baA",
+     "videoId": "pde03FT6baA",
+     "views": 4,
+     "viewsOriginal": "4 views · 1h ago"
+    },
+    {
+     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+     "link": "https://www.youtube.com/shorts/RmKz2GFoCWs",
+     "videoId": "RmKz2GFoCWs",
+     "views": 6,
+     "viewsOriginal": "6 views · 6h ago"
+    },
+    {
+     "title": "AI coding models ranked on 1,166 real tickets #shorts",
+     "link": "https://www.youtube.com/shorts/RU9FgsKElVc",
+     "videoId": "RU9FgsKElVc",
+     "views": 714,
+     "viewsOriginal": "714 views · 3h ago"
+    },
+    {
+     "title": "Copilot Code Review Now Flags Risky Dependencies (Off by Default)",
+     "link": "https://www.youtube.com/shorts/wNmJzVvnt-0",
+     "videoId": "wNmJzVvnt-0",
+     "views": 2000000,
+     "viewsOriginal": "2 views · 42 min ago"
+    },
+    {
+     "title": "AI Agents Are Writing Code. Who's Reviewing It?",
+     "link": "https://www.youtube.com/shorts/Aq-JD_JgG5M",
+     "videoId": "Aq-JD_JgG5M",
+     "views": 683,
+     "viewsOriginal": "683 views · 23h ago"
+    },
+    {
+     "title": "AI Coding Models Tier List (Dec 2026): Grok got an F #shorts",
+     "link": "https://www.youtube.com/shorts/fyamhzLDrHI",
+     "videoId": "fyamhzLDrHI",
+     "views": 841,
+     "viewsOriginal": "841 views · 10h ago"
+    },
+    {
+     "title": "Nobody enjoys reviewing AI-generated code",
+     "link": "https://www.youtube.com/shorts/YsPo4mHii2E",
+     "videoId": "YsPo4mHii2E",
+     "views": 0,
+     "viewsOriginal": "No views · 5h ago"
+    },
+    {
+     "title": "5 Tactics to Safely Automerge AI Code (11,000 Changes/Mo, 0.5% Revert)",
+     "link": "https://www.youtube.com/shorts/HzOjCkzPMTE",
+     "videoId": "HzOjCkzPMTE",
+     "views": 169,
+     "viewsOriginal": "169 views · 1d ago"
+    },
+    {
+     "title": "3 free ways to test code your AI wrote #shorts",
+     "link": "https://www.youtube.com/shorts/y7xXeSihaL8",
+     "videoId": "y7xXeSihaL8",
+     "views": 29,
+     "viewsOriginal": "29 views · 11h ago"
+    },
+    {
+     "title": "Is AI code really that bad?",
+     "link": "https://www.youtube.com/shorts/lIr7BKn-B5s",
+     "videoId": "lIr7BKn-B5s",
+     "views": 55,
+     "viewsOriginal": "55 views · 8h ago"
+    },
+    {
+     "title": "AI Builds Fast? Traceability Matters More Now!",
+     "link": "https://www.youtube.com/shorts/kjZGCOQMkZs",
+     "videoId": "kjZGCOQMkZs",
+     "views": 102,
+     "viewsOriginal": "102 views · 1d ago"
+    }
+   ]
+  }
+ ]
+}

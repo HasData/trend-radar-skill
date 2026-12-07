@@ -1,0 +1,20 @@
+{
+ "relatedQueries": {
+  "rising": [
+   {
+    "query": "ai code review tools",
+    "value": "+50%",
+    "extractedValue": 50,
+    "link": "https://trends.google.com/trends/explore?q=ai+code+review+tools&date=today+1-m&geo=US"
+   }
+  ],
+  "top": [
+   {
+    "query": "ai code review tools",
+    "value": "100",
+    "extractedValue": 100,
+    "link": "https://trends.google.com/trends/explore?q=ai+code+review+tools&date=today+1-m&geo=US"
+   }
+  ]
+ }
+}
