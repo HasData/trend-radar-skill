@@ -5,7 +5,7 @@ license: MIT
 compatibility: Python 3.9+ with the standard library only. Needs network access to api.hasdata.com and a HasData API key in HASDATA_API_KEY for live data. Runs on recorded data with --demo, without a key.
 metadata:
   author: HasData
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Trend Radar
@@ -82,5 +82,7 @@ Read `references/scoring.md` when the user asks why something got its place. In 
 ## Demo
 
 `--demo` reads real HasData responses recorded on December 5, 2026 for `vibe coding`, `mcp servers` and
-`ai code review` (US, English): `scan --demo`, `scan "vibe coding" --demo` and `compare --demo` work. The
-output header says DEMO.
+`ai code review` (US, English): `scan --demo`, `scan "vibe coding" --demo` and `compare --demo` work.
+`watch list --demo` and `changes --demo` read real HasData Monitors recorded on December 7, 2026 on the
+topic "openai". `watch create --demo` prints the plan and its cost and creates nothing. The output header
+says DEMO with the recording date. Anything outside those recordings stops with a message to set a key.

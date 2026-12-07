@@ -1,0 +1,87 @@
+{
+ "data": [
+  {
+   "id": "245842ae-2407-43a8-9218-e1d302507be6",
+   "name": "trend-radar · shorts",
+   "endpoint": "google_short_videos",
+   "resources": [
+    {
+     "id": "dac3b8d2-d854-48fd-aec6-021d9dc7eb5d",
+     "params": {
+      "q": "openai",
+      "gl": "us",
+      "hl": "en",
+      "tbs": "qdr:w"
+     }
+    }
+   ],
+   "schedule": {
+    "preset": "7d",
+    "cron": "50 11 * * 1",
+    "nextRunAt": "2026-12-14T11:50:00.000+00:00"
+   },
+   "status": "active",
+   "pauseReason": null,
+   "activity": {
+    "lastCheckAt": "2026-12-07T11:54:36.789Z",
+    "lastChangeAt": "2026-12-07T11:54:41.858Z",
+    "creditsSpent": 22
+   }
+  },
+  {
+   "id": "70f2c3ed-8f2a-4c9f-aa61-90b0f227e517",
+   "name": "trend-radar · youtube",
+   "endpoint": "youtube_search_api",
+   "resources": [
+    {
+     "id": "f8f8dded-f248-4a06-a519-87128d10c547",
+     "params": {
+      "q": "openai",
+      "gl": "us",
+      "hl": "en",
+      "date": "week"
+     }
+    }
+   ],
+   "schedule": {
+    "preset": "7d",
+    "cron": "50 11 * * 1",
+    "nextRunAt": "2026-12-14T11:50:00.000+00:00"
+   },
+   "status": "active",
+   "pauseReason": null,
+   "activity": {
+    "lastCheckAt": "2026-12-07T11:54:37.770Z",
+    "lastChangeAt": "2026-12-07T11:54:42.117Z",
+    "creditsSpent": 22
+   }
+  },
+  {
+   "id": "4492bddd-4ec4-4c05-94ee-f6488028cc51",
+   "name": "trend-radar · news",
+   "endpoint": "google_news",
+   "resources": [
+    {
+     "id": "74653872-28fd-4d8e-81ca-724e62265370",
+     "params": {
+      "q": "openai",
+      "gl": "us",
+      "hl": "en"
+     }
+    }
+   ],
+   "schedule": {
+    "preset": "7d",
+    "cron": "50 11 * * 1",
+    "nextRunAt": "2026-12-14T11:50:00.000+00:00"
+   },
+   "status": "active",
+   "pauseReason": null,
+   "activity": {
+    "lastCheckAt": "2026-12-07T11:54:38.646Z",
+    "lastChangeAt": "2026-12-07T11:54:42.958Z",
+    "creditsSpent": 22
+   }
+  }
+ ]
+}

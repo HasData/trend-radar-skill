@@ -1,0 +1,231 @@
+{
+ "data": [
+  {
+   "id": 1369,
+   "monitorId": "4492bddd-4ec4-4c05-94ee-f6488028cc51",
+   "resourceId": "74653872-28fd-4d8e-81ca-724e62265370",
+   "status": "changed",
+   "error": null,
+   "judge": {
+    "model": "gpt-4.1-mini",
+    "reason": "The change involves customer stories and cyber defense articles, not product launches or outages.",
+    "credits": 2,
+    "matters": false
+   },
+   "createdAt": "2026-12-07T11:54:42.958+00:00",
+   "diff": {
+    "kind": "fields",
+    "lists": [
+     {
+      "path": "newsResults",
+      "keys": [
+       "link"
+      ],
+      "added": [
+       {
+        "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+        "title": "Sierra completes 3 months of work in 2 days with Codex"
+       }
+      ],
+      "removed": [
+       {
+        "link": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/",
+        "title": "Strengthening NATO and allied cyber defenses with AI"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 1368,
+   "monitorId": "70f2c3ed-8f2a-4c9f-aa61-90b0f227e517",
+   "resourceId": "f8f8dded-f248-4a06-a519-87128d10c547",
+   "status": "changed",
+   "error": null,
+   "judge": {
+    "model": "gpt-4.1-mini",
+    "reason": "The changes are new and removed videos about OpenAI's financial and market status, not product launches or outages.",
+    "credits": 2,
+    "matters": false
+   },
+   "createdAt": "2026-12-07T11:54:42.117+00:00",
+   "diff": {
+    "kind": "fields",
+    "lists": [
+     {
+      "path": "videoResults",
+      "keys": [
+       "videoId"
+      ],
+      "added": [
+       {
+        "title": "OpenAI Cash Burn is Surging - OpenAI is DEAD",
+        "videoId": "81uNLoMbcJE"
+       },
+       {
+        "title": "Meet GPT-Live",
+        "videoId": "87DwPZhcdTQ"
+       },
+       {
+        "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+        "videoId": "JuSRyuPzWy4"
+       },
+       {
+        "title": "4 years of ChatGPT",
+        "videoId": "S01Brt-Svdw"
+       },
+       {
+        "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff | Bloomberg Intelligence",
+        "videoId": "Sw0lM4P5WFk"
+       },
+       {
+        "title": "Evolution of voice agents",
+        "videoId": "iuVLXY4x9ic"
+       },
+       {
+        "title": "OpenAI's Revenue Just Went Flat. Why It Rattled the Whole AI Trade | Deirdre Bosa Live",
+        "videoId": "jkCMJzIKaPE"
+       },
+       {
+        "title": "Meet your dot in ChatGPT | Will",
+        "videoId": "psqFjxfPap0"
+       },
+       {
+        "title": "Nasdaq futures slide on report OpenAI to miss internal revenue targets",
+        "videoId": "vuVw1OKEMI0"
+       }
+      ],
+      "removed": [
+       {
+        "title": "You Won't Believe What Just Happened To OpenAI",
+        "videoId": "11NdqIXpDWA"
+       },
+       {
+        "title": "OpenAI Insider WARNS: \"What's Coming In The Next 3 Years Will Be Absolutely Evil...\"",
+        "videoId": "4BWwgqla87o"
+       },
+       {
+        "title": "GPT-7 Is INSANE: OpenAI’s Plan to Reach AGI!",
+        "videoId": "4odZafvlRrs"
+       },
+       {
+        "title": "Apple & OpenAI Just Declared War on Each Other",
+        "videoId": "MRdr7BPJJpQ"
+       },
+       {
+        "title": "AI Foundation Models are 'Fastest Depreciating Assets in History' - OpenAI is DEAD",
+        "videoId": "Xu9lycAyrNQ"
+       },
+       {
+        "title": "Google just exposed OpenAI and Anthropic",
+        "videoId": "_Bk0_Dt6TPg"
+       },
+       {
+        "title": "Why I left OpenAI and walked away from $2 million | Daniel Kokotajlo and Lex Fridman",
+        "videoId": "_NwM864KLzk"
+       },
+       {
+        "title": "AI Bubble: ‘We have never seen something like this’ | Ed Zitron",
+        "videoId": "mynUNfY875Y"
+       },
+       {
+        "title": "OpenAI And Anthropic Just Sounded The Alarm",
+        "videoId": "p1ED9ZSeQ1k"
+       },
+       {
+        "title": "why OpenAI was TOLD TO STOP...",
+        "videoId": "uM1_BbokF6Y"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 1367,
+   "monitorId": "245842ae-2407-43a8-9218-e1d302507be6",
+   "resourceId": "dac3b8d2-d854-48fd-aec6-021d9dc7eb5d",
+   "status": "changed",
+   "error": null,
+   "judge": {
+    "model": "gpt-4.1-mini",
+    "reason": "New product launch of ChatGPT iOS app and OpenWorks program added",
+    "credits": 2,
+    "matters": true
+   },
+   "createdAt": "2026-12-07T11:54:41.858+00:00",
+   "diff": {
+    "kind": "fields",
+    "lists": [
+     {
+      "path": "shortVideos",
+      "keys": [
+       "link"
+      ],
+      "added": [
+       {
+        "link": "https://www.instagram.com/reel/DgYAndOJFe1/",
+        "title": "OpenAI has a new program called OpenWorks to help small ..."
+       },
+       {
+        "link": "https://www.instagram.com/reel/DglMfQChtkk/",
+        "title": "Openai just released a brand new ChatGPT iOS app. ..."
+       }
+      ],
+      "removed": [
+       {
+        "link": "https://www.facebook.com/berniesanders/videos/an-openai-agent-hacked-into-australias-national-healthcare-system-ai-cyberattack/1789357495483465/",
+        "title": "An OpenAI agent hacked into Australia's national healthcare ..."
+       },
+       {
+        "link": "https://www.youtube.com/shorts/RegH5FjT4bI",
+        "title": "OpenAI's former CTO just gave away a free AI for your laptop"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 1365,
+   "monitorId": "4492bddd-4ec4-4c05-94ee-f6488028cc51",
+   "resourceId": "74653872-28fd-4d8e-81ca-724e62265370",
+   "status": "baseline",
+   "error": null,
+   "judge": null,
+   "createdAt": "2026-12-07T11:50:35.206+00:00",
+   "diff": {
+    "kind": null,
+    "lists": []
+   }
+  },
+  {
+   "id": 1364,
+   "monitorId": "245842ae-2407-43a8-9218-e1d302507be6",
+   "resourceId": "dac3b8d2-d854-48fd-aec6-021d9dc7eb5d",
+   "status": "baseline",
+   "error": null,
+   "judge": null,
+   "createdAt": "2026-12-07T11:50:24.477+00:00",
+   "diff": {
+    "kind": null,
+    "lists": []
+   }
+  },
+  {
+   "id": 1363,
+   "monitorId": "70f2c3ed-8f2a-4c9f-aa61-90b0f227e517",
+   "resourceId": "f8f8dded-f248-4a06-a519-87128d10c547",
+   "status": "baseline",
+   "error": null,
+   "judge": null,
+   "createdAt": "2026-12-07T11:50:23.727+00:00",
+   "diff": {
+    "kind": null,
+    "lists": []
+   }
+  }
+ ],
+ "meta": null
+}

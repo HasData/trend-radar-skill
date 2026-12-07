@@ -99,21 +99,32 @@ def main():
         old.unlink()
     n = 0
     for f in sorted(day.glob("*.json")):
-        path = by_file[f.name.split("__")[0]]
+        if "__" in f.name:  # a cache written before the short names: <long-slug>__<hash>.json
+            slug, h = f.name[:-5].split("__")
+        else:
+            slug, h = f.name[:-5].rsplit("-", 1)
+        path = by_file.get(slug) or {radar.file_prefix(p): p for p in radar.ENDPOINTS.values()}[slug]
         data = json.loads(f.read_text(encoding="utf-8"))
-        (DEMO / "responses" / f.name).write_text(json.dumps(trim(path, data), ensure_ascii=False, indent=1),
+        (DEMO / "responses" / f"{radar.file_prefix(path)}-{h}.json").write_text(json.dumps(trim(path, data), ensure_ascii=False, indent=1),
                                                  encoding="utf-8")
         n += 1
     if args.monitors:
         key = os.environ["HASDATA_API_KEY"]
-        for path, params, fn in (("/monitors", {"q": radar.MONITOR_PREFIX, "perPage": 100}, trim_monitors),
-                                 ("/monitors/changes", {"limit": 100}, trim_changes)):
+
+        def get(path, params):
             url = radar.API + path + "?" + urllib.parse.urlencode(params)
-            req = urllib.request.Request(url, headers={"x-api-key": key})
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                data = json.loads(resp.read())
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"x-api-key": key}), timeout=60) as resp:
+                return json.loads(resp.read())
+
+        mons = trim_monitors(get("/monitors", {"q": radar.MONITOR_PREFIX, "perPage": 100}))
+        mons["data"] = [m for m in mons["data"] if (m.get("name") or "").startswith(radar.MONITOR_PREFIX)]
+        ours = {m["id"] for m in mons["data"]}
+        changes = trim_changes(get("/monitors/changes", {"limit": 100}))
+        changes["data"] = [r for r in changes["data"] if r.get("monitorId") in ours]  # never another monitor's data
+        for path, params, data in (("/monitors", {"q": radar.MONITOR_PREFIX, "perPage": 100}, mons),
+                                   ("/monitors/changes", {"limit": 100}, changes)):
             out = DEMO / "responses" / radar.sig_file(radar.signature(path, params))
-            out.write_text(json.dumps(fn(data), ensure_ascii=False, indent=1), encoding="utf-8")
+            out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
             n += 1
     cfg = json.loads((home / "config.json").read_text(encoding="utf-8"))
     recorded_at = max(f.stat().st_mtime for f in day.glob("*.json"))
@@ -121,6 +132,12 @@ def main():
     meta = {"recorded_at": datetime.fromtimestamp(recorded_at, timezone.utc).isoformat(timespec="seconds"),
             "config": {k: cfg[k] for k in ("topics", "country", "language", "window", "sources")},
             "note": "Real HasData API responses, trimmed to the fields the engine reads."}
+    old_meta = json.loads((DEMO / "meta.json").read_text(encoding="utf-8")) if (DEMO / "meta.json").exists() else {}
+    if args.monitors:
+        topics = sorted({(r.get("params") or {}).get("q", "") for m in mons["data"] for r in m.get("resources") or []})
+        meta["monitors"] = {"recorded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "topic": ", ".join(topics)}
+    elif old_meta.get("monitors"):
+        meta["monitors"] = old_meta["monitors"]
     (DEMO / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"demo: {n} responses from {day.name}")
 

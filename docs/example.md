@@ -17,7 +17,7 @@ Last 7 days · US · en · Dec 5, 2026 · demo data, 0 credits
 
 ## Your topics · last 7 days
 
-| Topic | Search, recent days | vs the 3 weeks before | News |
+| Topic | Search, last 14 days | vs the 3 weeks before | News |
 |---|---|---|---|
 | vibe coding | ▁█▆▃▃▇▄▁▂▂▃▄▂▁ | −13% ■ steady | 35 articles, 32 outlets |
 | mcp servers | ▂▂▆▇▆▂▂▁▂▆▆██▅ | −26% ▼ cooling | 38 articles, 28 outlets |

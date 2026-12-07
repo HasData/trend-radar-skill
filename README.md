@@ -40,10 +40,10 @@ up more than 50x. Nothing on the Trends page says why. Trend Radar does:
 
 ## Your topics · last 7 days
 
-| Topic          | Search, recent days | vs the 3 weeks before | News                    |
-| vibe coding    | ▁█▆▃▃▇▄▁▂▂▃▄▂▁      | −13% ■ steady         | 35 articles, 32 outlets |
-| mcp servers    | ▂▂▆▇▆▂▂▁▂▆▆██▅      | −26% ▼ cooling        | 38 articles, 28 outlets |
-| ai code review | ▆▅▆▆▆▁▃▁▃▆▅▆█▅      | −33% ▼ cooling        | 36 articles, 24 outlets |
+| Topic          | Search, last 14 days | vs the 3 weeks before | News                    |
+| vibe coding    | ▁█▆▃▃▇▄▁▂▂▃▄▂▁       | −13% ■ steady         | 35 articles, 32 outlets |
+| mcp servers    | ▂▂▆▇▆▂▂▁▂▆▆██▅       | −26% ▼ cooling        | 38 articles, 28 outlets |
+| ai code review | ▆▅▆▆▆▁▃▁▃▆▅▆█▅       | −33% ▼ cooling        | 36 articles, 24 outlets |
 ```
 
 …followed by the top stories for each topic, with links. Full output: [docs/example.md](docs/example.md).
@@ -55,7 +55,8 @@ git clone https://github.com/HasData/trend-radar-skill && cd trend-radar-skill
 python3 skills/trend-radar/scripts/radar.py scan --demo
 ```
 
-The demo runs on the real HasData responses behind the example above. Nothing to install.
+On Windows the command is `python` instead of `python3`. The demo runs on the real HasData responses behind
+the example above. Nothing to install, no key, no credits.
 
 ## Install
 
@@ -75,7 +76,7 @@ or just ask: *"What is breaking out around vibe coding, and why?"*
 <summary>Claude Code plugin, and other agents</summary>
 
 ```
-/plugin marketplace add HasData/trend-radar-skill
+/plugin marketplace add https://github.com/HasData/trend-radar-skill
 /plugin install trend-radar@hasdata-trend-radar
 ```
 
@@ -91,7 +92,10 @@ point it at `skills/`. Each command is a folder with a `SKILL.md`; all of them u
 | `/trend-radar <topics>` | Breakouts and the story behind each, how every topic is moving, and the top stories. 1 to 5 topics; `--save` remembers them, so `/trend-radar` alone becomes your morning brief |
 | `/trend-compare <a> <b>` | 2 to 5 topics on one Google Trends scale, this week's news count, and the countries where each is strongest |
 | `/trend-watch` | A daily or weekly HasData Monitor on your topics, with optional email and a plain-words filter. Asks before spending |
-| `/trend-changes` | What those monitors caught since you last looked |
+| `/trend-changes` | What those monitors caught since you last looked, grouped by source. What your goal filter set aside is counted with its reason and stays out of the list unless you ask (`--unfiltered`) |
+
+Every command takes `--demo` and runs on recorded HasData responses with no key: the scan and compare on
+three topics recorded on December 5, 2026, the monitors on "openai" recorded on December 7, 2026.
 
 ## HasData key and credits
 

@@ -29,7 +29,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 API = "https://api.hasdata.com"
 CREDITS_PER_CALL = 10  # Trends, News, Short Videos, YouTube Search, TikTok Search
 CREDITS = {"serp": 5}  # Google SERP Light
@@ -138,9 +138,15 @@ def signature(path: str, params: dict) -> str:
     return f"{path}?{query}"
 
 
+def file_prefix(path: str) -> str:
+    """A short name per endpoint, so cache and demo paths stay well under Windows' 260-character limit."""
+    short = {v: k for k, v in ENDPOINTS.items()}
+    short.update({"/monitors": "monitors", "/monitors/changes": "changes"})
+    return short.get(path) or path.strip("/").replace("/", "-")
+
+
 def sig_file(sig: str) -> str:
-    slug = sig.split("?")[0].strip("/").replace("/", "-")
-    return f"{slug}__{hashlib.sha1(sig.encode()).hexdigest()[:12]}.json"
+    return f"{file_prefix(sig.split('?')[0])}-{hashlib.sha1(sig.encode()).hexdigest()[:12]}.json"
 
 
 class Client:
@@ -265,6 +271,19 @@ def age_from_relative(text) -> float | None:
     else:
         key = unit[0]
     return int(m.group(1)) * _UNIT_HOURS[key]
+
+
+def views_from_text(text) -> int | None:
+    """'55K views · 21h ago' -> 55000, '1 view · 41 min ago' -> 1, 'No views' -> 0. The Shorts shelf's own
+    `views` field has read '1 view' as 1,000,000 (seen 2026-12-07), so the text wins when it can be read."""
+    t = str(text or "")
+    if re.match(r"\s*no views", t, re.I):
+        return 0
+    m = re.match(r"\s*([\d.,]+)\s*([KMB]?)\s+views?(?!\w)", t, re.I)
+    if not m:
+        return None
+    n = float(m.group(1).replace(",", ""))
+    return int(n * {"": 1, "K": 1e3, "M": 1e6, "B": 1e9}[m.group(2).upper()])
 
 
 def hours_since(dt: datetime | None) -> float | None:
@@ -467,7 +486,8 @@ def fetch_youtube(client, cfg, topic, spec):
         for r in shelf.get("shorts") or []:
             items.append({"platform": "youtube", "title": r.get("title") or "", "url": clean_youtube_link(r.get("link")),
                           "outlet": None, "age_h": age_from_relative(r.get("viewsOriginal")),
-                          "views": r.get("views"), "video_id": r.get("videoId")})
+                          "views": views_from_text(r.get("viewsOriginal")) if views_from_text(r.get("viewsOriginal")) is not None
+                          else r.get("views"), "video_id": r.get("videoId")})
     return items, err
 
 
@@ -801,10 +821,13 @@ def header_place(cfg) -> str:
     return f"{(cfg.get('country') or 'worldwide').upper()} · {cfg.get('language') or 'any language'}"
 
 
-def demo_note(client) -> list[str]:
+def demo_note(client, monitors: bool = False) -> list[str]:
     if not client.demo:
         return []
     meta = load_json(DEMO_DIR / "meta.json", {})
+    if monitors and meta.get("monitors"):
+        m = meta["monitors"]
+        return [f"> DEMO · real HasData Monitors recorded {m.get('recorded_at', '')[:10]} on the topic \"{m.get('topic', '')}\"", ""]
     return [f"> DEMO · real HasData responses recorded {meta.get('recorded_at', '')[:10]} · topics are fixed in demo mode", ""]
 
 
@@ -955,7 +978,7 @@ def render_breakouts(breakouts) -> list[str]:
 
 def topics_table(results, spec) -> list[str]:
     out = [f"## Your topics · {spec['name']}", "",
-           f"| Topic | Search, recent days | vs {spec['baseline']} | News |", "|---|---|---|---|"]
+           f"| Topic | Search, {'last 48 hours' if spec['hours'] == 24 else 'last 14 days'} | vs {spec['baseline']} | News |", "|---|---|---|---|"]
     for r in results:
         cov = r["coverage"]
         news = (f"{cov['recent']}{'+' if cov['saturated'] else ''} articles, {cov['outlets']} outlets"
@@ -1185,6 +1208,8 @@ def cmd_watch(args, client):
         what = "Deletes" if action == "delete" else "Checks now (costs credits like a request)"
         return (f"{what}: " + ", ".join(f"{m.get('name')} ({m.get('id')})" for m in mons)
                 + "\nRun again with --yes to confirm.")
+    if client.demo:
+        return "\n".join([f"Demo mode: would {action} {m.get('name')} ({m.get('id')}). Nothing is changed." for m in mons])
     done = []
     for m in mons:
         mid = m.get("id")
@@ -1218,42 +1243,60 @@ def cmd_changes(args, client):
     for m in mons.values():
         for res in m.get("resources") or []:
             topic_of[res.get("id")] = (res.get("params") or {}).get("q", "?")
-    new, errors = {}, []
+    # one group per topic and source; the goal filter (HasData's AI judge) rules on a whole check, so its verdict
+    # and reason belong to the group, and a group it set aside stays hidden unless --unfiltered
+    label = {"google_news": "News", "youtube_search_api": "YouTube", "google_short_videos": "Short videos"}
+    groups, errors = {}, []
     for r in results:
         mon = mons[r["monitorId"]]
         topic = topic_of.get(r.get("resourceId"), "?")
         if r.get("status") == "error":
             errors.append(f"{topic} · {mon.get('name')}: {(r.get('error') or {}).get('code', 'error')}")
             continue
-        judge = r.get("judge")
+        judge = r.get("judge") or {}
+        g = groups.setdefault((topic, label.get(mon.get("endpoint"), mon.get("endpoint"))),
+                              {"items": [], "kept": False, "judged": False, "reasons": []})
+        if judge:
+            g["judged"] = True
+            g["kept"] = g["kept"] or bool(judge.get("matters"))
+            if judge.get("reason") and judge["reason"] not in g["reasons"]:
+                g["reasons"].append(judge["reason"])
         for lst in ((r.get("diff") or {}).get("lists") or []):
             for item in lst.get("added") or []:
                 url = item.get("link") or (f"https://www.youtube.com/watch?v={item['videoId']}" if item.get("videoId") else "")
-                new.setdefault(topic, []).append({"title": item.get("title") or url, "url": url,
-                                                  "when": (r.get("createdAt") or "")[:10],
-                                                  "via": mon.get("endpoint"),
-                                                  "why": judge.get("reason") if judge else None})
+                if url and url not in {x["url"] for x in g["items"]}:
+                    g["items"].append({"title": item.get("title") or url, "url": url, "when": (r.get("createdAt") or "")[:10]})
+    groups = {k: v for k, v in groups.items() if v["items"]}
     if not client.demo and next_cursor and not args.peek:
         state["changes_cursor"] = next_cursor
         save_json(state_path, state)
     if args.json:
-        return {"new": new, "errors": errors, "cursor": next_cursor}
-    out = demo_note(client) + [f"# What your monitors caught{' (everything recent)' if not cursor else ' since last time'}", ""]
-    if not new:
+        return {"groups": [{"topic": t, "source": src, **g} for (t, src), g in groups.items()],
+                "errors": errors, "cursor": next_cursor}
+    out = demo_note(client, monitors=True) + [f"# What your monitors caught{' (everything recent)' if not cursor else ' since last time'}", ""]
+    if not groups:
         out.append("Nothing new since the last check.")
-    for topic, items in new.items():
-        out.append(f"## {topic} · {len(items)} new")
-        seen = set()
-        for it in items[:10]:
-            if it["url"] in seen:
+    hidden = 0
+    for topic in dict.fromkeys(t for t, _ in groups):
+        out.append(f"## {topic}")
+        for (t, src), g in groups.items():
+            if t != topic:
                 continue
-            seen.add(it["url"])
-            source = domain_name(it["url"])
-            out.append(f"- [{short_title(it['title'])}]({it['url']}) · {source} · found {it['when']}"
-                       + (f" · {it['why']}" if it.get("why") else ""))
-        if len(items) > 10:
-            out.append(f"- …and {len(items) - 10} more")
-        out.append("")
+            aside = g["judged"] and not g["kept"]
+            out.append(f"**{src}** · {len(g['items'])} new" + (" · set aside by your goal filter" if aside else ""))
+            if g["reasons"]:
+                out.append(f"Filter: {g['reasons'][0]}")
+            if aside and not args.unfiltered:
+                hidden += len(g["items"])
+                out.append("")
+                continue
+            for it in g["items"][:10]:
+                out.append(f"- [{short_title(it['title'])}]({it['url']}) · {domain_name(it['url'])} · found {it['when']}")
+            if len(g["items"]) > 10:
+                out.append(f"- …and {len(g['items']) - 10} more")
+            out.append("")
+    if hidden:
+        out.append(f"{hidden} item{'s' if hidden > 1 else ''} the goal filter set aside are not listed; --unfiltered shows them.")
     if errors:
         out.append("Checks that failed (not the same as nothing new): " + "; ".join(errors))
     out.append("Reading the feed is free; credits are spent only by the scheduled checks.")
@@ -1299,6 +1342,7 @@ def build_parser():
     s = common(sub.add_parser("changes", help="what the monitors caught since last time"), place=False)
     s.add_argument("--all", action="store_true", help="ignore the saved position, show the latest 100")
     s.add_argument("--peek", action="store_true", help="do not move the saved position")
+    s.add_argument("--unfiltered", action="store_true", help="also list what the goal filter set aside")
     return p
 
 
